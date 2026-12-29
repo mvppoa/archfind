@@ -6,26 +6,30 @@
 <title>Archeology Mapper: the documents</title>
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="people.css">
-<style>#books li{margin:.45em 0}#books{max-width:60em;padding:0 1.5em 3em}label{margin-right:1em}</style>
+<style>#books li{margin:.45em 0}#books{max-width:60em;padding:0 1.5em 3em}</style>
 </head>
 <body>
 <header>
   <h1>Documents</h1>
-  <nav aria-label="Other pages"><a href="people.html">Great people</a><a href="day.html">Day view</a><a href="index.html#trail">Whole trails</a><a href="sea.html">Sea routes</a><a href="index.html">Old maps</a></nav>
+  <nav aria-label="Other pages"><a href="people.html">Great people</a><a href="day.html">Day view</a><a href="index.html#trail">Whole trails</a><a href="sea.html">Sea routes</a></nav>
 </header>
 <main id="books">
   <p>The sources behind the trails, each linked to the place where it can be read online.</p>
-  <p><label>Whose documents <select id="who"><option value="">Everybody</option></select></label><label>Title <input id="q" type="search"></label></p>
+  <div class="find-one"><input id="person" type="search" placeholder="Whose documents: Alfred, Brazil" autocomplete="off" spellcheck="false" aria-label="Whose documents: type a name or a country"><div id="found" hidden></div>
+    <input id="q" type="search" placeholder="Words of a title" aria-label="Words of a title"></div>
+  <p id="chosen" hidden><b></b> <a href="#">Show everybody's</a></p>
   <p id="n" aria-live="polite"></p><ul id="list"></ul>
 </main>
 <script type="module">
+import { finder } from './finder.mjs'
 const $ = (s) => document.querySelector(s), [B, R] = await Promise.all(['documents.json', 'people.json'].map((f) => fetch(f).then((r) => r.json())))
-for (const p of R.people) $('#who').add(new Option(p.name, p.id))
-const read = () => { $('#who').value = (new URLSearchParams(location.hash.slice(1)).get('who') || '').split(',')[0]; draw() }
-const draw = () => { const w = $('#who').value, q = $('#q').value.toLowerCase(), l = B.filter((b) => (!w || b.who.includes(w)) && b.title.toLowerCase().includes(q))
+let who = ''
+const read = () => { who = (new URLSearchParams(location.hash.slice(1)).get('who') || '').split(',')[0]; draw() }
+const draw = () => { const q = $('#q').value.toLowerCase(), p = R.people.find((x) => x.id === who), l = B.filter((b) => (!p || b.who.includes(who)) && b.title.toLowerCase().includes(q))
+  $('#chosen').hidden = !p; $('#chosen b').textContent = p ? p.name : ''
   $('#n').textContent = `${l.length} ${l.length === 1 ? 'document' : 'documents'}`
   $('#list').replaceChildren(...l.map((b) => { const li = document.createElement('li'), a = document.createElement('a'); a.href = b.url; a.target = '_blank'; a.rel = 'noopener'; a.textContent = b.title; li.append(a, b.date ? ` (${b.date})` : ''); return li })) }
-$('#who').onchange = () => { history.replaceState(null, '', $('#who').value ? '#who=' + $('#who').value : location.pathname); draw() }
+finder($('#person'), $('#found'), { people: R.people, nations: R.nations, now: () => who, href: (p) => '#who=' + p.id })
 $('#q').oninput = draw; addEventListener('hashchange', read); read()
 </script>
 </body>

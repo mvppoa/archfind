@@ -120,3 +120,4 @@ table.ev td.w{font-family:Georgia,"Times New Roman",serif;max-width:360px}table.
 .find .in{padding:0 11px 9px}.find .in ul{margin:2px 0;padding-left:18px}.find .reg li{margin:4px 0}.find dd p{margin:0 0 4px}#card .find q{display:block;margin:6px 0 0;padding:4px 9px;background:#f6f5f1;border-left:3px solid #c9c3b3;font-family:Georgia,"Times New Roman",serif;font-style:normal}.find dd cite{padding-left:0}
 
 q:dir(rtl){font-style:normal!important}
+#drop .others.top{border-top:0;border-bottom:1px solid var(--line);margin:0 0 4px}

@@ -5,7 +5,7 @@ import { setLanguage, setWoman, say, pickLanguage, translatePage, tr, kept, amou
 import { hoursOf, clock, readHour } from './hours.mjs'
 import { diaryOf } from './diary.mjs'
 import { findsOf, knownTo } from './finds.mjs'
-import { greatHere, borrowed, joined, pick } from './people.mjs'
+import { greatHere, borrowed, joined, pick, countries } from './people.mjs'
 
 const $ = (s, el = document) => el.querySelector(s)
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]))
@@ -309,7 +309,7 @@ if (LANGS) { translatePage(document)
   $('#langs').hidden = false; $('#langs').innerHTML = Object.keys(LANGS).map((l) => `<button type="button" data-lang="${l}" lang="${l}" aria-pressed="${l === LANG}" title="${NAMES[l]}">${NAMES[l]}</button>`).join('') }
 if (HR) $('#zoom [data-zoom=hours]').hidden = false
 if (FI) $('#views [data-view=finds]').hidden = false
-if (T.find_hint) $('#who').placeholder = T.add_hint || T.find_hint.replace(/^Type a name/, 'Add a person')
+$('#who').placeholder = tr('Name or country: Alfred, Brazil')
 $('#date').setAttribute('aria-label', tr('The day shown. Type a day: {day}', { day: words(START.day) }))
 document.title = tr('Archeology Mapper: {name} day by day', { name: LEADNAME })
 map.on('load', () => {
@@ -648,9 +648,10 @@ function drawChips() {
 function drawDrop() {
   const q = $('#who').value, pool = T.people.filter((p) => !st.who.includes(p.id)), found = search(pool, q, 8), all = q.trim() ? search(pool, q).length : pool.length
   $('#drop').hidden = false
-  $('#drop').innerHTML = (st.who.length >= 4 ? `<p>${tr('Four people at most. Remove one with its × first.').replace(/^[^.]+\./, (m) => `<b>${m}</b>`)}</p>` : '')
+  const trails = elsewhere(q), land = !!q.trim() && countries(GREAT.people, q).length > 0
+  $('#drop').innerHTML = (land ? trails.replace('class="others"', 'class="others top"') : '') + (st.who.length >= 4 ? `<p>${tr('Four people at most. Remove one with its × first.').replace(/^[^.]+\./, (m) => `<b>${m}</b>`)}</p>` : '')
     + found.map((p, i) => `<button type="button" data-add="${esc(p.id)}" class="${i === 0 && q.trim() ? 'first' : ''}"><b>${esc(p.name)}</b><small>${esc(p.role)}${p.also.length ? ` · ${tr('also {names}', { names: p.also.slice(0, 3).map(esc).join(', ') })}` : ''}</small><em>${HERE.own[p.id] ? `${records(greatOf(HERE.own[p.id]).stops)}<br>${tr('own trail')}` : `${records(p.seen.length)}<br>${tr('{n} placed', { n: p.seen.filter((x) => x.c).length })}`}</em></button>`).join('')
-    + `<p>${q.trim() ? `${all === 1 ? tr('1 person matches “{q}”.', { q: esc(q.trim()) }) : tr('{n} people match “{q}”.', { n: all, q: esc(q.trim()) })}${HR || HAN ? '' : ' Æ, Ae and E, th and ð or þ, c and k are read as the same.'}` : tr('{n} people are in the index: {who}. Type a few letters.', { n: T.people.length, who: esc(T.index_note || 'kings, bishops, Danish leaders and his own men') })}${all ? '' : ' ' + tr('Nobody of that name is in the records used here.')}</p>` + elsewhere(q)
+    + `<p>${q.trim() ? `${all === 1 ? tr('1 person matches “{q}”.', { q: esc(q.trim()) }) : tr('{n} people match “{q}”.', { n: all, q: esc(q.trim()) })}${HR || HAN ? '' : ' Æ, Ae and E, th and ð or þ, c and k are read as the same.'}` : tr('{n} people are in the index: {who}. Type a few letters.', { n: T.people.length, who: esc(T.index_note || 'kings, bishops, Danish leaders and his own men') })}${all ? '' : ' ' + tr('Nobody of that name is in the records used here.')}</p>` + (land ? '' : trails)
 }
 function elsewhere(q) {
   const P = q.trim() ? pick(GREAT.people, { q }).filter((p) => p.id !== T.id) : []
@@ -691,7 +692,7 @@ function record(dir) {
 }
 
 $('#who').addEventListener('input', drawDrop); $('#who').addEventListener('focus', drawDrop)
-$('#who').addEventListener('keydown', (e) => { if (e.key === 'Enter') { const b = $('#drop [data-add]'); if (b) addPerson(b.dataset.add) } else if (e.key === 'Escape') { $('#drop').hidden = true; e.target.blur() } })
+$('#who').addEventListener('keydown', (e) => { if (e.key === 'Enter') { const a = $('#drop .others.top a'), b = $('#drop [data-add]'); if (a) a.click(); else if (b) addPerson(b.dataset.add); else $('#drop .others a')?.click() } else if (e.key === 'Escape') { $('#drop').hidden = true; e.target.blur() } })
 document.addEventListener('click', (e) => {
   const d = e.target.closest('[data-add],[data-drop],[data-find],[data-view],[data-zoom],[data-go],[data-step],[data-day],[data-open],[data-openleg],[data-sort],[data-row],[data-lang],[data-hour],#play,#csv')?.dataset, id = e.target.closest('#play,#csv')?.id
   if (!e.target.closest('.q')) $('#drop').hidden = true

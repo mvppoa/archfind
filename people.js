@@ -1,4 +1,4 @@
-import { pick, byNation, linkOf, linksOf, together, atYear, when } from './people.mjs'
+import { pick, countries, byNation, linkOf, linksOf, together, atYear, when } from './people.mjs'
 import { words } from './daylogic.mjs'
 const $ = (s) => document.querySelector(s), esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]))
 const load = async (f) => (await fetch(f)).json()
@@ -12,8 +12,8 @@ const go = (v) => { Object.assign(st, { all: false }, v); history.pushState(null
 
 function drawList() {
   $('#nations').innerHTML = `<button type="button" data-nation="" aria-pressed="${!st.nation}">All<span>${P.length}</span></button>` + R.nations.map((n) => `<button type="button" data-nation="${esc(n.name)}" aria-pressed="${st.nation === n.name}">${esc(n.name)}<span>${n.n}</span></button>`).join('')
-  const found = pick(P, st)
-  $('#list').innerHTML = byNation(found, st.nation).map((g) => `<h2>${esc(g.nation)}</h2>` + g.people.map((p) => `<article class="p" aria-current="${p.id === st.a || p.id === st.b}"><button type="button" data-a="${p.id}"><b>${esc(p.name)}</b><span>${esc(p.years)}</span>
+  const found = pick(P, st), land = st.nation || countries(P, st.q)[0], under = land && found.every((p) => p.nations.includes(land)) ? land : ''
+  $('#list').innerHTML = byNation(found, under).map((g) => `<h2>${esc(g.nation)}</h2>` + g.people.map((p) => `<article class="p" aria-current="${p.id === st.a || p.id === st.b}"><button type="button" data-a="${p.id}"><b>${esc(p.name)}</b><span>${esc(p.years)}</span>
     <small>${esc(p.role[0].toUpperCase() + p.role.slice(1))}. ${n_(p.stops, 'record')} on the map, ${n_(p.finds, 'possible find')}.</small></button>
     <div class="go"><a href="day.html#trail=${p.id}">Day by day</a><a href="index.html#trail/${p.id}">Whole trail</a><a href="day.html#trail=${p.id}&view=finds">Possible finds</a><a href="documents.html#who=${p.id}">Documents</a>${p.old.map((o) => `<a href="index.html#trail/${o.id}">${esc(o.what)}</a>`).join('')}</div></article>`).join('')).join('')
     || `<p>Nobody here is called “${esc(st.q)}”${st.nation ? ` in ${esc(st.nation)}` : ''}. <button type="button" class="more" data-clear>Show everybody</button></p>`
@@ -82,5 +82,5 @@ const tip = $('#tip'), show = (e) => { const t = e.target.closest?.('[data-tip]'
 document.addEventListener('mousemove', show); document.addEventListener('focusin', show)
 window.addEventListener('popstate', () => { read(); draw() }); window.addEventListener('hashchange', () => { read(); draw() })
 read(); draw()
-const FRESH = 'pages-of-2026-12-26'
-try { if (!localStorage.getItem(FRESH)) { await Promise.all(['index.html', 'day.html', 'day.js', 'day.css', 'trail.js', 'app.js', 'style.css', 'daylogic.mjs', 'finds.mjs', 'lang.mjs', 'diary.mjs', 'hours.mjs', 'trails.json', ...P.map((p) => `trail-${p.id}.json`)].map((f) => fetch(f, { cache: 'reload' }))); localStorage.setItem(FRESH, '1') } } catch { /* the pages still work: they are asked for anew by themselves */ }
+const FRESH = 'pages-of-2026-12-29'
+try { if (!localStorage.getItem(FRESH)) { await Promise.all(['index.html', 'day.html', 'day.js', 'day.css', 'trail.js', 'app.js', 'style.css', 'daylogic.mjs', 'finds.mjs', 'finder.mjs', 'people.mjs', 'lang.mjs', 'diary.mjs', 'hours.mjs', 'trails.json', ...P.map((p) => `trail-${p.id}.json`)].map((f) => fetch(f, { cache: 'reload' }))); localStorage.setItem(FRESH, '1') } } catch { /* the pages still work: they are asked for anew by themselves */ }

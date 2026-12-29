@@ -5,16 +5,16 @@ const miles = (m) => { const q = Math.round(m * 4) / 4, w = Math.floor(q); retur
 const CLASS = { 1: 'The record gives the road.', 2: 'Both ends are known; the road between is estimated.', 3: 'The order of the stops is not known, so no line is drawn.' }
 const fc = (f) => ({ type: 'FeatureCollection', features: f })
 import { search, present, dayHash, seaMiles, records, words, setCalendar, setYearShift } from './daylogic.mjs'
+import { finder } from './finder.mjs'
 import { diaryOf } from './diary.mjs'
 import { setLanguage, setWoman, say, pickLanguage, translatePage, tr, kept, amount, NAMES } from './lang.mjs'
 
-export async function initTrail({ map, maplibregl, getLayer, $, esc, openOriginal }) {
+export async function initTrail({ map, maplibregl, $, esc }) {
   const [people, great] = await Promise.all(['trails.json', 'people.json'].map(async (f) => (await fetch(f)).json()))
-  const nationOf = (id) => great.people.find((g) => g.id === id || g.old.some((o) => o.id === id))?.nations[0] || ''
   const files = {}, dicts = {}, imgs = []
   const menu = people.filter((p) => !p.part_of), lifeOf = (id) => people.find((p) => p.id === id)?.part_of || id
   let T = null, stop = {}, TR = null, pics = [], DI = null
-  const st = { on: false, who: null, leg: null, under: '', E: false, hunt: true, roads: true, band: true, cand: true, roman: true, ways: true, model: true, guess: true, heat: true, terrain: true, straight: false, thanes: true, court: true, danes: true, places: true, far: false, year: null, man: null, person: null, view: null, ground: null, focus: null }
+  const st = { on: false, who: null, leg: null, E: false, hunt: true, roads: true, band: true, cand: true, roman: true, ways: true, model: true, guess: true, heat: true, terrain: true, straight: false, thanes: true, court: true, danes: true, places: true, far: false, year: null, man: null, person: null, view: null, ground: null, focus: null }
   const src = (k, where) => { const s = T.sources[k]; return `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.short)}</a>${where ? ', ' + esc(where) : ''}` }
   const refs = (list) => list?.length ? ` <span class="soft">(${list.map(([k, w]) => src(k, w)).join('; ')})</span>` : ''
   const chip = (g) => `<span class="grade" style="background:${GRADE_COL[g]}">${g}</span>`
@@ -150,11 +150,6 @@ export async function initTrail({ map, maplibregl, getLayer, $, esc, openOrigina
     for (const id of ['t-ground', 't-ground-case']) map.setFilter(id, ['==', ['get', 'id'], (st.ground || '').replace('-detail', '')])
     for (const l of L) map.setLayoutProperty(l.id, 'visibility', st.on && (on[l.id] ?? true) ? 'visible' : 'none')
   }
-  const under = () => { const ly = getLayer(); ly.clear(); const o = T.overlays.find((x) => x.id === st.under)
-    if (o && !o.image) ly.addGeoreferenceAnnotation(o.annotation)
-    if (o?.image && !map.getSource('t-old')) { map.addSource('t-old', { type: 'image', url: o.image, coordinates: o.corners }); map.addLayer({ id: 't-old', type: 'raster', source: 't-old', paint: { 'raster-opacity': $('#op').value / 100, 'raster-fade-duration': 0 } }, 't-terrain') }
-    else if (o?.image) map.getSource('t-old').updateImage({ url: o.image, coordinates: o.corners })
-    if (map.getLayer('t-old')) map.setLayoutProperty('t-old', 'visibility', st.on && o?.image ? 'visible' : 'none') }
   const fit = (coords, max = 12) => { const b = new maplibregl.LngLatBounds(); coords.forEach((c) => b.extend(c)); map.fitBounds(b, { padding: 70, maxZoom: max, duration: 400 }) }
   const focus = (id) => { if (st.focus !== id) { st.focus = id; map.getSource('t-cand').setData(candData()) } }
 
@@ -200,7 +195,6 @@ export async function initTrail({ map, maplibregl, getLayer, $, esc, openOrigina
     const p = e.features[0].properties; pop.setLngLat(e.lngLat).setHTML(`${esc(p.n)}: ${esc(p.kind)}, outline rough and assumed<br>${esc(p.why)}`).addTo(map) })
   map.on('mouseleave', 't-terrain', () => pop.remove())
   hover('t-ground', (p) => `Path laid by the ground, a trial<br>${esc(p.n)}`)
-  $('#op').addEventListener('input', (e) => { for (const id of imgs) map.setPaintProperty('t-img-' + id, 'raster-opacity', e.target.value / 100); if (map.getLayer('t-old')) map.setPaintProperty('t-old', 'raster-opacity', e.target.value / 100) })
   hover('t-band', (p) => `Plate ${p.plate}: ${esc(p.a)} to ${esc(p.b)}<br>${miles(p.printed_miles)} miles on the strip, ${p.straight_miles} in a straight line`)
   map.on('click', 't-stops', (e) => { const ids = e.features[0].properties.ids.split(','); if (ids.length > 1) showMany(ids); else showStop(ids[0], false) })
   map.on('click', 't-cand', (e) => { if (!over(e, ['t-stops'])) showStop(e.features[0].properties.id, false) })
@@ -235,7 +229,7 @@ export async function initTrail({ map, maplibregl, getLayer, $, esc, openOrigina
       <p><b>Days.</b> ${esc(T.speed.note)} His words: “${esc(T.speed.quote)}” (${src(T.speed.source, T.speed.page)}).</p>
       <p><b>Not done.</b> No person has checked these readings. Roads away from the four strips are missing. The ground has been tried on one stretch only, and the trial did not find the road.</p>`
       : T.method.map(([h, p]) => `<p><b>${esc(h)}</b> ${esc(p)}</p>`).join('')
-    $('#body').innerHTML = `<label class="who"><span>${tr('Whose trail')}</span><select data-who>${[...new Set(menu.map((p) => nationOf(p.id)))].map((n) => `<optgroup label="${esc(n)}">${menu.filter((p) => nationOf(p.id) === n).map((p) => `<option value="${esc(p.id)}"${p.id === lifeOf(st.who) ? ' selected' : ''}>${esc(p.person)}, ${esc(p.years)}</option>`).join('')}</optgroup>`).join('')}</select></label><a class="act" href="people.html#a=${esc(great.people.find((g) => g.old.some((o) => o.id === st.who))?.id || st.who)}">${tr('All the great people, by nation')}</a>${T.lang && people.find((p) => p.id === st.who).languages ? `<div class="langs" role="group" aria-label="${tr('Language')}">${Object.keys(people.find((p) => p.id === st.who).languages).map((l) => `<button type="button" data-lang="${l}" lang="${l}" aria-pressed="${l === T.lang}">${NAMES[l]}</button>`).join('')}</div>` : ''}
+    $('#body').innerHTML = `<a class="act" href="people.html#a=${esc(great.people.find((g) => g.old.some((o) => o.id === st.who))?.id || st.who)}">${tr('All the great people, by nation')}</a>${T.lang && people.find((p) => p.id === st.who).languages ? `<div class="langs" role="group" aria-label="${tr('Language')}">${Object.keys(people.find((p) => p.id === st.who).languages).map((l) => `<button type="button" data-lang="${l}" lang="${l}" aria-pressed="${l === T.lang}">${NAMES[l]}</button>`).join('')}</div>` : ''}
       ${T.people ? `<label class="who"><span>${tr('Find a person around him')}</span><input type="search" data-find placeholder="${esc(T.find_hint || 'Type a name: ethel, guthrum, burgred')}" autocomplete="off"></label><div data-found></div>
       <a class="daylink" href="day.html${esc(dayHash({ trail: T.id, lang: T.lang }))}">${tr('Open the day view')}<small>${tr('Pick a day and see where he was, who was with him, and how sure that is.')}</small></a>` : ''}
       ${lifeOf(st.who) !== st.who ? `<button class="act" data-trail="${esc(lifeOf(st.who))}">Back to his whole life</button><a class="daylink" href="day.html${esc(dayHash({ trail: lifeOf(st.who) }))}">${tr('Open the day view')}<small>${tr('Pick a day and see where he was, who was with him, and how sure that is.')}</small></a>` : great.people.find((g) => g.id === st.who)?.old.map((o) => `<button class="act" data-trail="${esc(o.id)}">${esc(o.what)}</button>`).join('') || ''}
@@ -265,9 +259,6 @@ export async function initTrail({ map, maplibregl, getLayer, $, esc, openOrigina
       ${Object.values(has).some(Boolean) ? `<h2>${tr('On the map')}</h2>` : ''}
       ${opt('places', tr('Every place of his records, larger where he has more days'))}${opt('model', tr('Routes by the travel model'))}${opt('guess', HAN() ? tr('Assumed links between records (grey)') : T.days ? 'Assumed links between records close in time (grey, dashed)' : 'Assumed links between records (grey)')}${T.days && T.travel && !HAN() ? `<label class="opt"><input type="checkbox" data-opt="far" ${st.far ? 'checked' : ''}> Assumed ways across gaps of months or years<small>Off, a thin dotted thread shows the order only. On, the travel model draws a way, though no text says ${say('he')} went from one to the other.</small></label>` : ''}${''}${opt('straight', tr('Straight lines, the least possible distance'))}${T.danes ? `<label class="opt">Year <input type="range" data-year min="848" max="899" value="${st.year ?? 848}" style="vertical-align:middle;width:55%"> <b data-yearlab>${st.year ?? 'All years'}</b><small>Move it to run through time: ${say('his trail')} up to that year; the fighting, his men, the court and the Danish army in that year. Far left shows everything.</small></label>`
       : years() ? `<label class="opt">Year <input type="range" data-year min="${years()[0]}" max="${years()[1]}" value="${st.year ?? years()[0]}" style="vertical-align:middle;width:55%"> <b data-yearlab>${st.year ?? 'All years'}</b><small>Move it to run through time: ${say('his trail')} up to that year, and the fighting of that year. Far left shows everything.</small></label>` : ''}${opt('danes', 'The Danish armies')}${opt('thanes', 'His ealdormen and thanes')}${opt('court', 'Where the court is assumed for acts with no place')}${opt('heat', tr('Heat of the fighting'))}${opt('terrain', 'Forest, marsh and moor (rough, assumed)')}${opt('roman', HAN() ? esc(T.roman.heading) || tr('Roads of Qin and Han') : 'Roman roads')}${T.travel ? '' : opt('ways', 'Ways by Roman roads that hold steady')}${opt('roads', 'Roads of the 1675 survey')}${opt('band', 'Band each road could have run in')}${opt('hunt', 'Villages of the Essex hunt')}${opt('cand', 'Proposed sites of disputed places')}${opt('E', esc(T.grade_e_label || 'Traditions (grade E)'))}
-      ${T.overlays.length || !(T.hours || HAN()) ? `<h2>${tr('Old map underneath')}</h2>
-      <label class="opt"><input type="radio" name="under" value="" ${st.under ? '' : 'checked'}> ${tr('None, modern map only')}</label>
-      ${T.overlays.map((o) => `<label class="opt"><input type="radio" name="under" value="${o.id}" ${st.under === o.id ? 'checked' : ''}> ${esc(o.title)}, ${o.year}<small>${o.image ? `${esc(o.note)} <a href="${esc(o.page)}" target="_blank" rel="noopener">${esc(o.owner)}</a>` : `Typical error ${o.error_km.toFixed(1)} km from ${o.points} public control points. <a href="${esc(o.page)}" target="_blank" rel="noopener">David Rumsey ${esc(o.list_no)}</a>`}</small></label>`).join('')}` : ''}
       ${T.roads ? `<h2>The roads</h2><p class="soft">${esc(T.reading)}</p>
       ${T.roads.map((r) => `<button class="row" data-road="${r.id}"><b>Plate ${r.plate}</b> ${esc(r.title)}<small>${miles(r.printed_miles)} miles used here, ${r.points.length} places read</small></button>`).join('')}
       <button class="row" data-diagram><b>${T.diagram.year}</b> ${esc(T.diagram.title)}<small>A diagram of the same survey, used to check the figures</small></button>` : ''}
@@ -507,9 +498,6 @@ export async function initTrail({ map, maplibregl, getLayer, $, esc, openOrigina
   }
   const gshow = (id) => { st.ground = id; vis(); fit(pics.find((p) => p.id === id).corners, 15) }
 
-  const strip = (id, pt) => { const r = T.roads.find((x) => x.id === id), p = pt == null ? null : r.points[+pt]
-    openOriginal({ year: r.edition, title: `Plate ${r.plate}. ${r.title}`, iiif: r.iiif }, p && [p.x, p.y, p.w], { rects: p ? null : r.points.filter((q) => q.x != null).map((q) => [q.x, q.y, q.w, { n: q.printed }]) }) }
-
   $('#body').addEventListener('click', (e) => {
     if (!st.on || !T) return
     const b = e.target.closest('button'); if (!b) return
@@ -535,9 +523,7 @@ export async function initTrail({ map, maplibregl, getLayer, $, esc, openOrigina
     else if ('towns' in d) showTowns()
     else if (d.hunt) showHunt(+d.hunt)
     else if ('huntall' in d) showHuntAll()
-    else if (d.strip) strip(d.strip, d.pt)
     else if (d.road) showRoad(d.road)
-    else if ('diagram' in d) openOriginal({ year: T.diagram.year, title: T.diagram.title, iiif: T.diagram.iiif }, null, { view: T.diagram.region })
   })
   $('#body').addEventListener('input', (e) => {
     if (st.on && T && 'find' in e.target.dataset) {
@@ -553,10 +539,8 @@ export async function initTrail({ map, maplibregl, getLayer, $, esc, openOrigina
   $('#body').addEventListener('change', (e) => {
     if (!st.on || !T) return
     const i = e.target
-    if ('who' in i.dataset) use(i.value)
-    else if (i.dataset.opt) { st[i.dataset.opt] = i.checked; if (i.dataset.opt === 'E') { map.getSource('t-stops').setData(stopsData()); home() }
+    if (i.dataset.opt) { st[i.dataset.opt] = i.checked; if (i.dataset.opt === 'E') { map.getSource('t-stops').setData(stopsData()); home() }
       if (['ways', 'model', 'guess', 'straight', 'far'].includes(i.dataset.opt)) map.getSource('t-routes').setData(routesData()); vis() }
-    else if (i.name === 'under') { st.under = i.value; under() }
   })
 
   async function use(id, lang) {
@@ -566,26 +550,28 @@ export async function initTrail({ map, maplibregl, getLayer, $, esc, openOrigina
     if (l !== 'en') dicts[l] ||= await read(`lang/${l}.json`)
     if (data.diary) files[data.diary] ||= await read(data.diary)
     setLanguage(l, dicts[l]); setWoman(data.lead?.woman); translatePage(document); setCalendar(data.calendar); setYearShift(data.year_shift)
-    T = data; DI = data.diary ? diaryOf(files[data.diary], l) : null; st.who = p.id; st.leg = null; st.ground = null; st.under = ''; st.view = null; st.focus = null; st.year = null; st.man = null; st.person = null
+    T = data; DI = data.diary ? diaryOf(files[data.diary], l) : null; st.who = p.id; st.leg = null; st.ground = null; st.view = null; st.focus = null; st.year = null; st.man = null; st.person = null
     stop = Object.fromEntries(T.stops.map((s) => [s.id, s]))
     TR = T.terrain || null; pics = TR ? [...TR.trials, ...(TR.details || [])] : []
     for (const x of pics) if (!imgs.includes(x.id)) {
       map.addSource('t-img-' + x.id, { type: 'image', url: x.image, coordinates: x.corners })
-      const l = { id: 't-img-' + x.id, type: 'raster', source: 't-img-' + x.id, paint: { 'raster-opacity': $('#op').value / 100, 'raster-fade-duration': 0 } }
+      const l = { id: 't-img-' + x.id, type: 'raster', source: 't-img-' + x.id, paint: { 'raster-opacity': 0.8, 'raster-fade-duration': 0 } }
       map.addLayer({ ...l, layout: { visibility: 'none' } }, 't-band'); L.push(l); imgs.push(x.id)
     }
     for (const k in DATA) map.getSource(k).setData(DATA[k]())
     if (!st.on) return
     history.replaceState(null, '', '#trail/' + p.id + (p.languages ? '/' + l : ''))
-    $('#opacity').hidden = !!(T.hours || HAN()) && !T.overlays.length
-    vis(); under(); home(); $('#body').scrollTop = 0
+    vis(); home(); $('#body').scrollTop = 0
     map.fitBounds([[T.bbox[0], T.bbox[1]], [T.bbox[2], T.bbox[3]]], { padding: 60, duration: 0 })
   }
+
+  finder($('#q'), $('#found'), { people: great.people, nations: great.nations, now: () => lifeOf(st.who), href: (p) => `#trail/${p.id}` })
+  const asked = () => location.hash.match(/^#trail\/([^/]+)(?:\/(\w+))?/) || []
+  window.addEventListener('hashchange', () => { const [, id, l] = asked(); if (st.on && id && (id !== st.who || (l && l !== T.lang))) use(id, l) })
 
   return {
     people,
     get data() { return T },
-    show(id) { st.on = true; const h = location.hash.match(/^#trail\/([^/]+)(?:\/(\w+))?/) || []; return use(id || st.who || h[1], h[2]) },
-    hide() { st.on = false; $('#opacity').hidden = false; setLanguage('en'); setWoman(false); translatePage(document); vis(); if (map.getLayer('t-old')) map.setLayoutProperty('t-old', 'visibility', 'none'); pop.remove(); history.replaceState(null, '', location.pathname + location.search) }
+    show(id) { st.on = true; const h = asked(); return use(id || st.who || h[1], h[2]) }
   }
 }

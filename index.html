@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Archeology Mapper: old maps of Britain</title>
+<title>Archeology Mapper: the trails of great people</title>
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="vendor/maplibre/maplibre-gl.css">
 <link rel="stylesheet" href="style.css">
@@ -11,21 +11,12 @@
 </head>
 <body>
 <aside id="panel">
-  <div id="modes" role="tablist" aria-label="What to show" data-tr-label="What to show"><button type="button" role="tab" data-mode="maps" aria-selected="true" data-tr="Old maps">Old maps</button><button type="button" role="tab" data-mode="trail" aria-selected="false" data-tr="Trails">Trails</button><a href="people.html" data-tr="Great people">Great people</a></div>
-  <label class="search"><span class="sr">Search a place by old or modern name</span>
-    <input id="q" type="search" placeholder="Search a town: York, Yorck, Londres" autocomplete="off"></label>
+  <div class="find-one"><label for="q" data-tr="Find a person">Find a person</label>
+    <input id="q" type="search" placeholder="Name or country: Alfred, Brazil" data-tr-placeholder="Name or country: Alfred, Brazil" autocomplete="off" spellcheck="false">
+    <div id="found" hidden></div></div>
   <div id="body"></div>
 </aside>
-<main>
-  <div id="map" aria-label="Map"></div>
-  <div id="opacity" class="float"><label for="op" data-tr="Old map">Old map</label><input id="op" type="range" min="0" max="100" value="80"><output id="opv">80%</output><label class="chk"><input id="poss" type="checkbox"> Show unverified names</label></div>
-  <div id="original" hidden>
-    <header><strong id="otitle"></strong><button id="oclose" type="button">Close original</button></header>
-    <div id="osd"></div>
-  </div>
-  <nav id="timeline" aria-label="Choose a map by year"></nav>
-</main>
-<script src="vendor/osd/openseadragon.min.js"></script>
+<main><div id="map" aria-label="Map" data-tr-label="Map"></div></main>
 <script type="module" src="app.js"></script>
 </body>
 </html>
