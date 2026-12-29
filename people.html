@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Archeology Mapper: great people</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="people.css">
+</head>
+<body>
+<header>
+  <h1>Great people</h1>
+  <nav aria-label="Other pages"><a href="day.html">Day view</a><a href="index.html#trail">Whole trails</a><a href="documents.html">Documents</a><a href="sea.html">Sea routes</a><a href="index.html">Old maps</a></nav>
+</header>
+<section id="find" aria-label="Find a person">
+  <input id="q" type="search" placeholder="Type a name: Clarence, Pedro, Gaozu" autocomplete="off" aria-label="Type a name, a title or a nation">
+  <div id="nations" role="group" aria-label="Choose by nation"></div>
+</section>
+<main>
+  <section id="list" aria-label="The people"></section>
+  <section id="links" aria-live="polite" aria-label="How they are linked"></section>
+</main>
+<div id="tip" role="status" hidden></div>
+<script type="module" src="people.js"></script>
+</body>
+</html>

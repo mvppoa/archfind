@@ -1,0 +1,2592 @@
+[
+ {
+  "id": "alfred",
+  "person": "Alfred the Great",
+  "years": "849 to 899",
+  "file": "trail-alfred.json",
+  "order": 2
+ },
+ {
+  "id": "edward-the-elder",
+  "person": "Edward the Elder",
+  "years": "about 875 to 924",
+  "file": "trail-edward-the-elder.json",
+  "order": 2.1
+ },
+ {
+  "id": "athelstan",
+  "person": "Athelstan",
+  "years": "about 894 to 939",
+  "file": "trail-athelstan.json",
+  "order": 2.15
+ },
+ {
+  "id": "edmund-i",
+  "person": "Edmund I",
+  "years": "921 to 946",
+  "file": "trail-edmund-i.json",
+  "order": 2.2
+ },
+ {
+  "id": "eadred",
+  "person": "Eadred",
+  "years": "about 923 to 955",
+  "file": "trail-eadred.json",
+  "order": 2.25
+ },
+ {
+  "id": "eadwig",
+  "person": "Eadwig",
+  "years": "about 940 to 959",
+  "file": "trail-eadwig.json",
+  "order": 2.3
+ },
+ {
+  "id": "edgar",
+  "person": "Edgar",
+  "years": "about 943 to 975",
+  "file": "trail-edgar.json",
+  "order": 2.35
+ },
+ {
+  "id": "edward-the-martyr",
+  "person": "Edward the Martyr",
+  "years": "about 962 to 978",
+  "file": "trail-edward-the-martyr.json",
+  "order": 2.4
+ },
+ {
+  "id": "aethelred",
+  "person": "Æthelred II",
+  "years": "about 966 to 1016",
+  "file": "trail-aethelred.json",
+  "order": 2.45
+ },
+ {
+  "id": "sweyn",
+  "person": "Sweyn Forkbeard",
+  "years": "about 960 to 1014",
+  "file": "trail-sweyn.json",
+  "order": 2.5
+ },
+ {
+  "id": "edmund-ironside",
+  "person": "Edmund Ironside",
+  "years": "about 990 to 1016",
+  "file": "trail-edmund-ironside.json",
+  "order": 2.55
+ },
+ {
+  "id": "cnut",
+  "person": "Cnut the Great",
+  "years": "about 995 to 1035",
+  "file": "trail-cnut.json",
+  "order": 2.6
+ },
+ {
+  "id": "harold-i",
+  "person": "Harold I",
+  "years": "about 1016 to 1040",
+  "file": "trail-harold-i.json",
+  "order": 2.65
+ },
+ {
+  "id": "harthacnut",
+  "person": "Harthacnut",
+  "years": "about 1018 to 1042",
+  "file": "trail-harthacnut.json",
+  "order": 2.7
+ },
+ {
+  "id": "edward-the-confessor",
+  "person": "Edward the Confessor",
+  "years": "about 1004 to 1066",
+  "file": "trail-edward-the-confessor.json",
+  "order": 2.75
+ },
+ {
+  "id": "harold-ii",
+  "person": "Harold II",
+  "years": "about 1022 to 1066",
+  "file": "trail-harold-ii.json",
+  "order": 2.8
+ },
+ {
+  "id": "william",
+  "person": "William the Conqueror",
+  "years": "about 1040 to 1087",
+  "file": "trail-william.json",
+  "order": 3
+ },
+ {
+  "id": "william-ii",
+  "person": "William II",
+  "years": "about 1057 to 1100",
+  "file": "trail-william-ii.json",
+  "order": 3.02
+ },
+ {
+  "id": "henry-i",
+  "person": "Henry I",
+  "years": "about 1068 to 1135",
+  "file": "trail-henry-i.json",
+  "order": 3.1
+ },
+ {
+  "id": "stephen",
+  "person": "King Stephen",
+  "years": "about 1096 to 1154",
+  "file": "trail-stephen.json",
+  "order": 3.101
+ },
+ {
+  "id": "henry-ii",
+  "person": "Henry II",
+  "years": "1133 to 1189",
+  "file": "trail-henry-ii.json",
+  "order": 3.102
+ },
+ {
+  "id": "richard-i",
+  "person": "Richard I",
+  "years": "1157 to 1199",
+  "file": "trail-richard-i.json",
+  "order": 3.103
+ },
+ {
+  "id": "john",
+  "person": "John",
+  "years": "1166 to 1216",
+  "file": "trail-john.json",
+  "order": 3.104
+ },
+ {
+  "id": "henry-iii",
+  "person": "Henry III",
+  "years": "1207 to 1272",
+  "file": "trail-henry-iii.json",
+  "order": 3.105
+ },
+ {
+  "id": "edward-i",
+  "person": "Edward I",
+  "years": "1239 to 1307",
+  "file": "trail-edward-i.json",
+  "order": 3.106
+ },
+ {
+  "id": "edward-ii",
+  "person": "Edward II",
+  "years": "1284 to 1327",
+  "file": "trail-edward-ii.json",
+  "order": 3.107
+ },
+ {
+  "id": "edward-iii",
+  "person": "Edward III",
+  "years": "1312 to 1377",
+  "file": "trail-edward-iii.json",
+  "order": 3.108
+ },
+ {
+  "id": "richard-ii",
+  "person": "Richard II",
+  "years": "1367 to 1400",
+  "file": "trail-richard-ii.json",
+  "order": 3.109
+ },
+ {
+  "id": "henry-iv",
+  "person": "Henry IV",
+  "years": "1367 to 1413",
+  "file": "trail-henry-iv.json",
+  "order": 3.12
+ },
+ {
+  "id": "henry-v",
+  "person": "Henry V",
+  "years": "1386 to 1422",
+  "file": "trail-henry-v.json",
+  "order": 3.13
+ },
+ {
+  "id": "henry-vi",
+  "person": "Henry VI",
+  "years": "1421 to 1471",
+  "file": "trail-henry-vi.json",
+  "order": 3.14
+ },
+ {
+  "id": "edward-iv",
+  "person": "Edward IV",
+  "years": "1442 to 1483",
+  "file": "trail-edward-iv.json",
+  "order": 3.15
+ },
+ {
+  "id": "edward-v",
+  "person": "Edward V",
+  "years": "1470 to 1483",
+  "file": "trail-edward-v.json",
+  "order": 3.16
+ },
+ {
+  "id": "clarence",
+  "person": "George, Duke of Clarence",
+  "years": "1449 to 1478",
+  "file": "trail-clarence.json",
+  "order": 3.17
+ },
+ {
+  "id": "richard-iii",
+  "person": "Richard III",
+  "years": "1452 to 1485",
+  "file": "trail-richard-iii.json",
+  "order": 3.2
+ },
+ {
+  "id": "henry-vii",
+  "person": "Henry VII",
+  "years": "1457 to 1509",
+  "file": "trail-henry-vii.json",
+  "order": 3.21
+ },
+ {
+  "id": "henry-viii",
+  "person": "Henry VIII",
+  "years": "1491 to 1547",
+  "file": "trail-henry-viii.json",
+  "order": 3.22
+ },
+ {
+  "id": "edward-vi",
+  "person": "Edward VI",
+  "years": "1537 to 1553",
+  "file": "trail-edward-vi.json",
+  "order": 3.23
+ },
+ {
+  "id": "mary-i",
+  "person": "Mary I",
+  "years": "1516 to 1558",
+  "file": "trail-mary-i.json",
+  "order": 3.24
+ },
+ {
+  "id": "elizabeth-i",
+  "person": "Elizabeth I",
+  "years": "1533 to 1603",
+  "file": "trail-elizabeth-i.json",
+  "order": 3.25
+ },
+ {
+  "id": "james-i",
+  "person": "James I",
+  "years": "1566 to 1625",
+  "file": "trail-james-i.json",
+  "order": 3.26
+ },
+ {
+  "id": "charles-i",
+  "person": "Charles I",
+  "years": "1600 to 1649",
+  "file": "trail-charles-i.json",
+  "order": 3.27
+ },
+ {
+  "id": "charles-ii",
+  "person": "Charles II",
+  "years": "1630 to 1685",
+  "file": "trail-charles-ii.json",
+  "order": 3.28
+ },
+ {
+  "id": "james-ii",
+  "person": "James II",
+  "years": "1633 to 1701",
+  "file": "trail-james-ii.json",
+  "order": 3.29
+ },
+ {
+  "id": "william-iii",
+  "person": "William III",
+  "years": "1650 to 1702",
+  "file": "trail-william-iii.json",
+  "order": 3.3
+ },
+ {
+  "id": "mary-ii",
+  "person": "Mary II",
+  "years": "1662 to 1694",
+  "file": "trail-mary-ii.json",
+  "order": 3.31
+ },
+ {
+  "id": "anne",
+  "person": "Anne",
+  "years": "1665 to 1714",
+  "file": "trail-anne.json",
+  "order": 3.32
+ },
+ {
+  "id": "george-i",
+  "person": "George I",
+  "years": "1660 to 1727",
+  "file": "trail-george-i.json",
+  "order": 3.33
+ },
+ {
+  "id": "george-ii",
+  "person": "George II",
+  "years": "1683 to 1760",
+  "file": "trail-george-ii.json",
+  "order": 3.34
+ },
+ {
+  "id": "george-iii",
+  "person": "George III",
+  "years": "1738 to 1820",
+  "file": "trail-george-iii.json",
+  "order": 3.35
+ },
+ {
+  "id": "george-iv",
+  "person": "George IV",
+  "years": "1762 to 1830",
+  "file": "trail-george-iv.json",
+  "order": 3.36
+ },
+ {
+  "id": "william-iv",
+  "person": "William IV",
+  "years": "1765 to 1837",
+  "file": "trail-william-iv.json",
+  "order": 3.37
+ },
+ {
+  "id": "victoria",
+  "person": "Victoria",
+  "years": "1819 to 1901",
+  "file": "trail-victoria.json",
+  "order": 3.38
+ },
+ {
+  "id": "pedro-i",
+  "person": "Dom Pedro I",
+  "years": "1798 to 1834",
+  "file": "trail-pedro-i.json",
+  "languages": {
+   "en": "trail-pedro-i.json",
+   "pt": "trail-pedro-i.pt.json",
+   "fr": "trail-pedro-i.fr.json"
+  },
+  "order": 3.5
+ },
+ {
+  "id": "pedro-ii",
+  "person": "Dom Pedro II",
+  "years": "1825 to 1891",
+  "file": "trail-pedro-ii.json",
+  "languages": {
+   "en": "trail-pedro-ii.json",
+   "pt": "trail-pedro-ii.pt.json",
+   "fr": "trail-pedro-ii.fr.json"
+  },
+  "order": 4
+ },
+ {
+  "id": "liu-bang",
+  "person": "Liu Bang (Emperor Gaozu of Han) 劉邦",
+  "years": "256 or 247 to 195 BC",
+  "file": "trail-liu-bang.json",
+  "languages": {
+   "en": "trail-liu-bang.json",
+   "zh": "trail-liu-bang.zh.json"
+  },
+  "order": 5
+ },
+ {
+  "id": "qin-shi-huang",
+  "person": "Qin Shi Huang, First Emperor of China",
+  "years": "259 to 210 BC",
+  "file": "trail-qin-shi-huang.json",
+  "order": 5.5
+ },
+ {
+  "id": "genghis-khan",
+  "person": "Genghis Khan",
+  "years": "about 1162 to 1227",
+  "file": "trail-genghis-khan.json",
+  "order": 5.6
+ },
+ {
+  "id": "ogedei-khan",
+  "person": "Ögedei Khan",
+  "years": "1186 to 1241",
+  "file": "trail-ogedei-khan.json",
+  "order": 5.65
+ },
+ {
+  "id": "alexander",
+  "person": "Alexander the Great",
+  "years": "356 to 323 BC",
+  "file": "trail-alexander.json",
+  "order": 5.7
+ },
+ {
+  "id": "toyotomi-hideyoshi",
+  "person": "Toyotomi Hideyoshi",
+  "years": "1536 to 1598",
+  "file": "trail-toyotomi-hideyoshi.json",
+  "order": 5.8
+ },
+ {
+  "id": "yi-sun-sin",
+  "person": "Yi Sun-sin",
+  "years": "1545 to 1598",
+  "file": "trail-yi-sun-sin.json",
+  "order": 5.9
+ },
+ {
+  "id": "porus",
+  "person": "Porus",
+  "years": "lived until about 317 BC",
+  "file": "trail-porus.json",
+  "order": 5.9
+ },
+ {
+  "id": "chandragupta",
+  "person": "Chandragupta Maurya",
+  "years": "about 340 BC to about 297 BC",
+  "file": "trail-chandragupta.json",
+  "order": 5.91
+ },
+ {
+  "id": "ashoka",
+  "person": "Ashoka",
+  "years": "about 304 BC to about 232 BC",
+  "file": "trail-ashoka.json",
+  "order": 5.92
+ },
+ {
+  "id": "samudragupta",
+  "person": "Samudragupta",
+  "years": "ruled about 335 to about 375",
+  "file": "trail-samudragupta.json",
+  "order": 5.93
+ },
+ {
+  "id": "harsha",
+  "person": "Harsha",
+  "years": "590 to 647",
+  "file": "trail-harsha.json",
+  "order": 5.94
+ },
+ {
+  "id": "akbar",
+  "person": "Akbar",
+  "years": "1542 to 1605",
+  "file": "trail-akbar.json",
+  "order": 5.95
+ },
+ {
+  "id": "cleopatra",
+  "person": "Cleopatra",
+  "years": "70 to 30 BC",
+  "file": "trail-cleopatra.json",
+  "order": 5.96
+ },
+ {
+  "id": "mansa-musa",
+  "person": "Mansa Musa",
+  "years": "about 1280 to 1337",
+  "file": "trail-mansa-musa.json",
+  "order": 5.97
+ },
+ {
+  "id": "charlemagne",
+  "person": "Charlemagne",
+  "years": "about 748 to 814",
+  "file": "trail-charlemagne.json",
+  "order": 6.001
+ },
+ {
+  "id": "louis-pious",
+  "person": "Louis",
+  "years": "778 to 840",
+  "file": "trail-louis-pious.json",
+  "order": 6.002
+ },
+ {
+  "id": "charles-bald",
+  "person": "Charles",
+  "years": "823 to 877",
+  "file": "trail-charles-bald.json",
+  "order": 6.003
+ },
+ {
+  "id": "louis-stammerer",
+  "person": "Louis",
+  "years": "846 to 879",
+  "file": "trail-louis-stammerer.json",
+  "order": 6.004
+ },
+ {
+  "id": "louis-iii",
+  "person": "Louis",
+  "years": "about 863 to 882",
+  "file": "trail-louis-iii.json",
+  "order": 6.005
+ },
+ {
+  "id": "carloman-ii",
+  "person": "Carloman",
+  "years": "about 866 to 884",
+  "file": "trail-carloman-ii.json",
+  "order": 6.006
+ },
+ {
+  "id": "charles-fat",
+  "person": "Charles",
+  "years": "839 to 888",
+  "file": "trail-charles-fat.json",
+  "order": 6.007
+ },
+ {
+  "id": "odo",
+  "person": "Odo",
+  "years": "about 857 to 898",
+  "file": "trail-odo.json",
+  "order": 6.008
+ },
+ {
+  "id": "charles-simple",
+  "person": "Charles",
+  "years": "879 to 929",
+  "file": "trail-charles-simple.json",
+  "order": 6.009
+ },
+ {
+  "id": "robert-i",
+  "person": "Robert",
+  "years": "about 866 to 923",
+  "file": "trail-robert-i.json",
+  "order": 6.01
+ },
+ {
+  "id": "rudolph",
+  "person": "Rudolph",
+  "years": "about 890 to 936",
+  "file": "trail-rudolph.json",
+  "order": 6.011
+ },
+ {
+  "id": "louis-iv",
+  "person": "Louis",
+  "years": "about 920 to 954",
+  "file": "trail-louis-iv.json",
+  "order": 6.012
+ },
+ {
+  "id": "lothair-france",
+  "person": "Lothair",
+  "years": "941 to 986",
+  "file": "trail-lothair-france.json",
+  "order": 6.013
+ },
+ {
+  "id": "louis-v",
+  "person": "Louis",
+  "years": "about 967 to 987",
+  "file": "trail-louis-v.json",
+  "order": 6.014
+ },
+ {
+  "id": "hugh-capet",
+  "person": "Hugh",
+  "years": "about 940 to 996",
+  "file": "trail-hugh-capet.json",
+  "order": 6.015
+ },
+ {
+  "id": "robert-ii",
+  "person": "Robert",
+  "years": "about 970 to 1031",
+  "file": "trail-robert-ii.json",
+  "order": 6.016
+ },
+ {
+  "id": "henry-i-france",
+  "person": "Henry",
+  "years": "1008 to 1060",
+  "file": "trail-henry-i-france.json",
+  "order": 6.017
+ },
+ {
+  "id": "philip-i",
+  "person": "Philip",
+  "years": "1052 to 1108",
+  "file": "trail-philip-i.json",
+  "order": 6.018
+ },
+ {
+  "id": "louis-vi",
+  "person": "Louis",
+  "years": "1081 to 1137",
+  "file": "trail-louis-vi.json",
+  "order": 6.019
+ },
+ {
+  "id": "louis-vii",
+  "person": "Louis",
+  "years": "1120 to 1180",
+  "file": "trail-louis-vii.json",
+  "order": 6.02
+ },
+ {
+  "id": "philip-ii-augustus",
+  "person": "Philip",
+  "years": "1165 to 1223",
+  "file": "trail-philip-ii-augustus.json",
+  "order": 6.021
+ },
+ {
+  "id": "louis-viii",
+  "person": "Louis",
+  "years": "1187 to 1226",
+  "file": "trail-louis-viii.json",
+  "order": 6.022
+ },
+ {
+  "id": "louis-ix",
+  "person": "Louis",
+  "years": "1214 to 1270",
+  "file": "trail-louis-ix.json",
+  "order": 6.023
+ },
+ {
+  "id": "philip-iii",
+  "person": "Philip",
+  "years": "1245 to 1285",
+  "file": "trail-philip-iii.json",
+  "order": 6.024
+ },
+ {
+  "id": "philip-iv",
+  "person": "Philip",
+  "years": "1268 to 1314",
+  "file": "trail-philip-iv.json",
+  "order": 6.025
+ },
+ {
+  "id": "louis-x",
+  "person": "Louis",
+  "years": "1289 to 1316",
+  "file": "trail-louis-x.json",
+  "order": 6.026
+ },
+ {
+  "id": "philip-v",
+  "person": "Philip",
+  "years": "about 1293 to 1322",
+  "file": "trail-philip-v.json",
+  "order": 6.027
+ },
+ {
+  "id": "charles-iv",
+  "person": "Charles",
+  "years": "1294 to 1328",
+  "file": "trail-charles-iv.json",
+  "order": 6.028
+ },
+ {
+  "id": "philip-vi",
+  "person": "Philip",
+  "years": "1293 to 1350",
+  "file": "trail-philip-vi.json",
+  "order": 6.03
+ },
+ {
+  "id": "john-ii",
+  "person": "John",
+  "years": "1319 to 1364",
+  "file": "trail-john-ii.json",
+  "order": 6.031
+ },
+ {
+  "id": "charles-v",
+  "person": "Charles",
+  "years": "1338 to 1380",
+  "file": "trail-charles-v.json",
+  "order": 6.032
+ },
+ {
+  "id": "charles-vi",
+  "person": "Charles",
+  "years": "1368 to 1422",
+  "file": "trail-charles-vi.json",
+  "order": 6.033
+ },
+ {
+  "id": "charles-vii",
+  "person": "Charles",
+  "years": "1403 to 1461",
+  "file": "trail-charles-vii.json",
+  "order": 6.034
+ },
+ {
+  "id": "louis-xi",
+  "person": "Louis",
+  "years": "1423 to 1483",
+  "file": "trail-louis-xi.json",
+  "order": 6.035
+ },
+ {
+  "id": "charles-viii",
+  "person": "Charles",
+  "years": "1470 to 1498",
+  "file": "trail-charles-viii.json",
+  "order": 6.036
+ },
+ {
+  "id": "louis-xii",
+  "person": "Louis",
+  "years": "1462 to 1515",
+  "file": "trail-louis-xii.json",
+  "order": 6.037
+ },
+ {
+  "id": "joan-of-arc",
+  "person": "Joan",
+  "years": "about 1412 to 1431",
+  "file": "trail-joan-of-arc.json",
+  "order": 6.04
+ },
+ {
+  "id": "du-guesclin",
+  "person": "Du Guesclin",
+  "years": "about 1320 to 1380",
+  "file": "trail-du-guesclin.json",
+  "order": 6.045
+ },
+ {
+  "id": "francis-i",
+  "person": "Francis",
+  "years": "1494 to 1547",
+  "file": "trail-francis-i.json",
+  "order": 6.051
+ },
+ {
+  "id": "henry-ii-france",
+  "person": "Henry",
+  "years": "1519 to 1559",
+  "file": "trail-henry-ii-france.json",
+  "order": 6.052
+ },
+ {
+  "id": "francis-ii-france",
+  "person": "Francis",
+  "years": "1544 to 1560",
+  "file": "trail-francis-ii-france.json",
+  "order": 6.053
+ },
+ {
+  "id": "charles-ix",
+  "person": "Charles",
+  "years": "1550 to 1574",
+  "file": "trail-charles-ix.json",
+  "order": 6.054
+ },
+ {
+  "id": "henry-iii-france",
+  "person": "Henry",
+  "years": "1551 to 1589",
+  "file": "trail-henry-iii-france.json",
+  "order": 6.055
+ },
+ {
+  "id": "catherine-de-medici",
+  "person": "Catherine",
+  "years": "1519 to 1589",
+  "file": "trail-catherine-de-medici.json",
+  "order": 6.056
+ },
+ {
+  "id": "henry-iv-france",
+  "person": "Henry",
+  "years": "1553 to 1610",
+  "file": "trail-henry-iv-france.json",
+  "order": 6.057
+ },
+ {
+  "id": "louis-xiii",
+  "person": "Louis",
+  "years": "1601 to 1643",
+  "file": "trail-louis-xiii.json",
+  "order": 6.058
+ },
+ {
+  "id": "richelieu",
+  "person": "Richelieu",
+  "years": "1585 to 1642",
+  "file": "trail-richelieu.json",
+  "order": 6.059
+ },
+ {
+  "id": "louis-xiv",
+  "person": "Louis",
+  "years": "1638 to 1715",
+  "file": "trail-louis-xiv.json",
+  "order": 6.059
+ },
+ {
+  "id": "champlain",
+  "person": "Champlain",
+  "years": "about 1567 to 1635",
+  "file": "trail-champlain.json",
+  "order": 6.06
+ },
+ {
+  "id": "louis-xv",
+  "person": "Louis",
+  "years": "1710 to 1774",
+  "file": "trail-louis-xv.json",
+  "order": 6.06
+ },
+ {
+  "id": "louis-xvi",
+  "person": "Louis",
+  "years": "1754 to 1793",
+  "file": "trail-louis-xvi.json",
+  "order": 6.061
+ },
+ {
+  "id": "marie-antoinette",
+  "person": "Antoinette",
+  "years": "1755 to 1793",
+  "file": "trail-marie-antoinette.json",
+  "order": 6.062
+ },
+ {
+  "id": "napoleon",
+  "person": "Napoleon",
+  "years": "1769 to 1821",
+  "file": "trail-napoleon.json",
+  "order": 6.063
+ },
+ {
+  "id": "louis-xviii",
+  "person": "Louis XVIII",
+  "years": "1755 to 1824",
+  "file": "trail-louis-xviii.json",
+  "order": 6.064
+ },
+ {
+  "id": "charles-x",
+  "person": "Charles",
+  "years": "1757 to 1836",
+  "file": "trail-charles-x.json",
+  "order": 6.065
+ },
+ {
+  "id": "louis-philippe",
+  "person": "Louis Philippe",
+  "years": "1773 to 1850",
+  "file": "trail-louis-philippe.json",
+  "order": 6.066
+ },
+ {
+  "id": "napoleon-iii",
+  "person": "Louis Napoleon",
+  "years": "1808 to 1873",
+  "file": "trail-napoleon-iii.json",
+  "order": 6.067
+ },
+ {
+  "id": "alfonso-ii-asturias",
+  "person": "Alfonso",
+  "years": "about 760 to 842",
+  "file": "trail-alfonso-ii-asturias.json",
+  "order": 7.0
+ },
+ {
+  "id": "ramiro-i-asturias",
+  "person": "Ramiro",
+  "years": "about 790 to 850",
+  "file": "trail-ramiro-i-asturias.json",
+  "order": 7.001
+ },
+ {
+  "id": "dahir",
+  "person": "Dahir",
+  "years": "about 661 to 712",
+  "file": "trail-dahir.json",
+  "order": 7.001
+ },
+ {
+  "id": "ordono-i",
+  "person": "Ordoño",
+  "years": "about 821 to 866",
+  "file": "trail-ordono-i.json",
+  "order": 7.002
+ },
+ {
+  "id": "lalitaditya",
+  "person": "Lalitaditya",
+  "years": "ruled about 724 to about 760",
+  "file": "trail-lalitaditya.json",
+  "order": 7.002
+ },
+ {
+  "id": "alfonso-iii-asturias",
+  "person": "Alfonso",
+  "years": "about 848 to 910",
+  "file": "trail-alfonso-iii-asturias.json",
+  "order": 7.003
+ },
+ {
+  "id": "didda",
+  "person": "Didda",
+  "years": "about 930 to 1003",
+  "file": "trail-didda.json",
+  "order": 7.003
+ },
+ {
+  "id": "garcia-i-leon",
+  "person": "García",
+  "years": "about 871 to 914",
+  "file": "trail-garcia-i-leon.json",
+  "order": 7.004
+ },
+ {
+  "id": "jayapala",
+  "person": "Jayapala",
+  "years": "ruled about 964 to 1002",
+  "file": "trail-jayapala.json",
+  "order": 7.004
+ },
+ {
+  "id": "ordono-ii",
+  "person": "Ordoño",
+  "years": "about 873 to 924",
+  "file": "trail-ordono-ii.json",
+  "order": 7.005
+ },
+ {
+  "id": "rajaraja",
+  "person": "Rajaraja",
+  "years": "ruled 985 to 1014",
+  "file": "trail-rajaraja.json",
+  "order": 7.005
+ },
+ {
+  "id": "fruela-ii",
+  "person": "Fruela",
+  "years": "about 875 to 925",
+  "file": "trail-fruela-ii.json",
+  "order": 7.006
+ },
+ {
+  "id": "rajendra",
+  "person": "Rajendra",
+  "years": "ruled about 1012 to 1044",
+  "file": "trail-rajendra.json",
+  "order": 7.006
+ },
+ {
+  "id": "ramanuja",
+  "person": "Ramanuja",
+  "years": "1017 to 1137",
+  "file": "trail-ramanuja.json",
+  "order": 7.0065
+ },
+ {
+  "id": "alfonso-iv",
+  "person": "Alfonso",
+  "years": "about 900 to 933",
+  "file": "trail-alfonso-iv.json",
+  "order": 7.007
+ },
+ {
+  "id": "prithviraj",
+  "person": "Prithviraj",
+  "years": "about 1166 to 1192",
+  "file": "trail-prithviraj.json",
+  "order": 7.007
+ },
+ {
+  "id": "ramiro-ii-leon",
+  "person": "Ramiro",
+  "years": "about 900 to 951",
+  "file": "trail-ramiro-ii-leon.json",
+  "order": 7.008
+ },
+ {
+  "id": "buddha",
+  "person": "The Buddha",
+  "years": "about 563 to 483 BC",
+  "file": "trail-buddha.json",
+  "order": 7.008
+ },
+ {
+  "id": "ordono-iii",
+  "person": "Ordoño",
+  "years": "about 925 to 956",
+  "file": "trail-ordono-iii.json",
+  "order": 7.009
+ },
+ {
+  "id": "mahavira",
+  "person": "Mahavira",
+  "years": "about 599 to 527 BC",
+  "file": "trail-mahavira.json",
+  "order": 7.009
+ },
+ {
+  "id": "sancho-i-leon",
+  "person": "Sancho",
+  "years": "about 932 to 966",
+  "file": "trail-sancho-i-leon.json",
+  "order": 7.01
+ },
+ {
+  "id": "ordono-iv",
+  "person": "Ordoño",
+  "years": "about 926 to 962",
+  "file": "trail-ordono-iv.json",
+  "order": 7.011
+ },
+ {
+  "id": "ramiro-iii",
+  "person": "Ramiro",
+  "years": "about 961 to 985",
+  "file": "trail-ramiro-iii.json",
+  "order": 7.012
+ },
+ {
+  "id": "bermudo-ii",
+  "person": "Bermudo",
+  "years": "about 953 to 999",
+  "file": "trail-bermudo-ii.json",
+  "order": 7.013
+ },
+ {
+  "id": "alfonso-v-leon",
+  "person": "Alfonso",
+  "years": "994 to 1028",
+  "file": "trail-alfonso-v-leon.json",
+  "order": 7.014
+ },
+ {
+  "id": "bermudo-iii",
+  "person": "Bermudo",
+  "years": "about 1017 to 1037",
+  "file": "trail-bermudo-iii.json",
+  "order": 7.015
+ },
+ {
+  "id": "abd-al-rahman-ii",
+  "person": "Abd al-Rahman",
+  "years": "792 to 852",
+  "file": "trail-abd-al-rahman-ii.json",
+  "order": 7.02
+ },
+ {
+  "id": "aibak",
+  "person": "Qutbuddin Aibak",
+  "years": "about 1150 to 1210",
+  "file": "trail-aibak.json",
+  "order": 7.02
+ },
+ {
+  "id": "abd-al-rahman-iii",
+  "person": "Abd al-Rahman",
+  "years": "890 to 961",
+  "file": "trail-abd-al-rahman-iii.json",
+  "order": 7.021
+ },
+ {
+  "id": "iltutmish",
+  "person": "Shamsuddin Iltutmish",
+  "years": "about 1180 to 1236",
+  "file": "trail-iltutmish.json",
+  "order": 7.021
+ },
+ {
+  "id": "al-hakam-ii",
+  "person": "Al-Hakam",
+  "years": "915 to 976",
+  "file": "trail-al-hakam-ii.json",
+  "order": 7.022
+ },
+ {
+  "id": "razia",
+  "person": "Razia Sultan",
+  "years": "about 1205 to 1240",
+  "file": "trail-razia.json",
+  "order": 7.022
+ },
+ {
+  "id": "almanzor",
+  "person": "Almanzor",
+  "years": "about 938 to 1002",
+  "file": "trail-almanzor.json",
+  "order": 7.023
+ },
+ {
+  "id": "balban",
+  "person": "Ghiyasuddin Balban",
+  "years": "about 1205 to 1287",
+  "file": "trail-balban.json",
+  "order": 7.023
+ },
+ {
+  "id": "ferdinand-i-leon",
+  "person": "Ferdinand",
+  "years": "about 1016 to 1065",
+  "file": "trail-ferdinand-i-leon.json",
+  "order": 7.03
+ },
+ {
+  "id": "alauddin",
+  "person": "Alauddin Khalji",
+  "years": "about 1266 to 1316",
+  "file": "trail-alauddin.json",
+  "order": 7.03
+ },
+ {
+  "id": "sancho-ii-castile",
+  "person": "Sancho",
+  "years": "about 1038 to 1072",
+  "file": "trail-sancho-ii-castile.json",
+  "order": 7.031
+ },
+ {
+  "id": "kafur",
+  "person": "Malik Kafur",
+  "years": "about 1275 to 1316",
+  "file": "trail-kafur.json",
+  "order": 7.031
+ },
+ {
+  "id": "alfonso-vi",
+  "person": "Alfonso",
+  "years": "about 1040 to 1109",
+  "file": "trail-alfonso-vi.json",
+  "order": 7.032
+ },
+ {
+  "id": "ghiyas",
+  "person": "Ghiyasuddin Tughluq",
+  "years": "about 1260 to 1325",
+  "file": "trail-ghiyas.json",
+  "order": 7.032
+ },
+ {
+  "id": "el-cid",
+  "person": "the Cid",
+  "years": "about 1043 to 1099",
+  "file": "trail-el-cid.json",
+  "order": 7.033
+ },
+ {
+  "id": "muhammadtughluq",
+  "person": "Muhammad bin Tughluq",
+  "years": "about 1290 to 1351",
+  "file": "trail-muhammadtughluq.json",
+  "order": 7.033
+ },
+ {
+  "id": "urraca-leon",
+  "person": "Urraca",
+  "years": "about 1080 to 1126",
+  "file": "trail-urraca-leon.json",
+  "order": 7.034
+ },
+ {
+  "id": "firuz",
+  "person": "Firuz Shah Tughluq",
+  "years": "about 1309 to 1388",
+  "file": "trail-firuz.json",
+  "order": 7.034
+ },
+ {
+  "id": "alfonso-vii",
+  "person": "Alfonso",
+  "years": "1105 to 1157",
+  "file": "trail-alfonso-vii.json",
+  "order": 7.035
+ },
+ {
+  "id": "amirkhusrau",
+  "person": "Amir Khusrau",
+  "years": "1253 to 1325",
+  "file": "trail-amirkhusrau.json",
+  "order": 7.035
+ },
+ {
+  "id": "sancho-iii-castile",
+  "person": "Sancho",
+  "years": "about 1134 to 1158",
+  "file": "trail-sancho-iii-castile.json",
+  "order": 7.036
+ },
+ {
+  "id": "sikandarlodi",
+  "person": "Sikandar Lodi",
+  "years": "about 1458 to 1517",
+  "file": "trail-sikandarlodi.json",
+  "order": 7.036
+ },
+ {
+  "id": "ferdinand-ii-leon",
+  "person": "Ferdinand",
+  "years": "about 1137 to 1188",
+  "file": "trail-ferdinand-ii-leon.json",
+  "order": 7.037
+ },
+ {
+  "id": "ibrahimlodi",
+  "person": "Ibrahim Lodi",
+  "years": "about 1480 to 1526",
+  "file": "trail-ibrahimlodi.json",
+  "order": 7.037
+ },
+ {
+  "id": "alfonso-ix",
+  "person": "Alfonso",
+  "years": "1171 to 1230",
+  "file": "trail-alfonso-ix.json",
+  "order": 7.038
+ },
+ {
+  "id": "ranasanga",
+  "person": "Rana Sanga",
+  "years": "1482 to 1528",
+  "file": "trail-ranasanga.json",
+  "order": 7.038
+ },
+ {
+  "id": "alfonso-viii",
+  "person": "Alfonso",
+  "years": "1155 to 1214",
+  "file": "trail-alfonso-viii.json",
+  "order": 7.039
+ },
+ {
+  "id": "ranakumbha",
+  "person": "Rana Kumbha",
+  "years": "1433 to 1468",
+  "file": "trail-ranakumbha.json",
+  "order": 7.039
+ },
+ {
+  "id": "henry-i-castile",
+  "person": "Henry",
+  "years": "1204 to 1217",
+  "file": "trail-henry-i-castile.json",
+  "order": 7.04
+ },
+ {
+  "id": "mahmudbegada",
+  "person": "Mahmud Begada",
+  "years": "1459 to 1511",
+  "file": "trail-mahmudbegada.json",
+  "order": 7.04
+ },
+ {
+  "id": "berengaria-castile",
+  "person": "Berengaria",
+  "years": "about 1180 to 1246",
+  "file": "trail-berengaria-castile.json",
+  "order": 7.041
+ },
+ {
+  "id": "bahadurgujarat",
+  "person": "Bahadur Shah of Gujarat",
+  "years": "1525 to 1537",
+  "file": "trail-bahadurgujarat.json",
+  "order": 7.041
+ },
+ {
+  "id": "ferdinand-iii",
+  "person": "Ferdinand",
+  "years": "1201 to 1252",
+  "file": "trail-ferdinand-iii.json",
+  "order": 7.042
+ },
+ {
+  "id": "krishnadevaraya",
+  "person": "Krishnadevaraya",
+  "years": "1509 to 1529",
+  "file": "trail-krishnadevaraya.json",
+  "order": 7.042
+ },
+ {
+  "id": "alfonso-x",
+  "person": "Alfonso",
+  "years": "1221 to 1284",
+  "file": "trail-alfonso-x.json",
+  "order": 7.043
+ },
+ {
+  "id": "ramaraya",
+  "person": "Rama Raya",
+  "years": "1525 to 1565",
+  "file": "trail-ramaraya.json",
+  "order": 7.043
+ },
+ {
+  "id": "sancho-iv",
+  "person": "Sancho",
+  "years": "1258 to 1295",
+  "file": "trail-sancho-iv.json",
+  "order": 7.044
+ },
+ {
+  "id": "chandbibi",
+  "person": "Chand Bibi",
+  "years": "1564 to 1600",
+  "file": "trail-chandbibi.json",
+  "order": 7.044
+ },
+ {
+  "id": "ferdinand-iv",
+  "person": "Ferdinand",
+  "years": "1285 to 1312",
+  "file": "trail-ferdinand-iv.json",
+  "order": 7.045
+ },
+ {
+  "id": "kabir",
+  "person": "Kabir",
+  "years": "about 1440 to 1518",
+  "file": "trail-kabir.json",
+  "order": 7.045
+ },
+ {
+  "id": "chaitanya",
+  "person": "Chaitanya",
+  "years": "1486 to 1533",
+  "file": "trail-chaitanya.json",
+  "order": 7.046
+ },
+ {
+  "id": "malikambar",
+  "person": "Malik Ambar",
+  "years": "1600 to 1626",
+  "file": "trail-malikambar.json",
+  "order": 7.047
+ },
+ {
+  "id": "alfonso-xi",
+  "person": "Alfonso",
+  "years": "1311 to 1350",
+  "file": "trail-alfonso-xi.json",
+  "order": 7.05
+ },
+ {
+  "id": "peter-the-cruel",
+  "person": "Peter",
+  "years": "1334 to 1369",
+  "file": "trail-peter-the-cruel.json",
+  "order": 7.051
+ },
+ {
+  "id": "henry-ii-castile",
+  "person": "Henry",
+  "years": "1334 to 1379",
+  "file": "trail-henry-ii-castile.json",
+  "order": 7.052
+ },
+ {
+  "id": "john-i-castile",
+  "person": "John",
+  "years": "1358 to 1390",
+  "file": "trail-john-i-castile.json",
+  "order": 7.053
+ },
+ {
+  "id": "henry-iii-castile",
+  "person": "Henry",
+  "years": "1379 to 1406",
+  "file": "trail-henry-iii-castile.json",
+  "order": 7.054
+ },
+ {
+  "id": "john-ii-castile",
+  "person": "John",
+  "years": "1405 to 1454",
+  "file": "trail-john-ii-castile.json",
+  "order": 7.055
+ },
+ {
+  "id": "nanak",
+  "person": "Nanak",
+  "years": "1469 to 1539",
+  "file": "trail-nanak.json",
+  "order": 7.055
+ },
+ {
+  "id": "henry-iv-castile",
+  "person": "Henry",
+  "years": "1425 to 1474",
+  "file": "trail-henry-iv-castile.json",
+  "order": 7.056
+ },
+ {
+  "id": "isabella",
+  "person": "Isabella",
+  "years": "1451 to 1504",
+  "file": "trail-isabella.json",
+  "order": 7.057
+ },
+ {
+  "id": "columbus",
+  "person": "Columbus",
+  "years": "1451 to 1506",
+  "file": "trail-columbus.json",
+  "order": 7.0572
+ },
+ {
+  "id": "pizarro",
+  "person": "Pizarro",
+  "years": "about 1478 to 1541",
+  "file": "trail-pizarro.json",
+  "order": 7.0574
+ },
+ {
+  "id": "joanna-castile",
+  "person": "Joanna",
+  "years": "1479 to 1555",
+  "file": "trail-joanna-castile.json",
+  "order": 7.058
+ },
+ {
+  "id": "charles-v-emperor",
+  "person": "Charles",
+  "years": "1500 to 1558",
+  "file": "trail-charles-v-emperor.json",
+  "order": 7.059
+ },
+ {
+  "id": "philip-ii-spain",
+  "person": "Philip",
+  "years": "1527 to 1598",
+  "file": "trail-philip-ii-spain.json",
+  "order": 7.0592
+ },
+ {
+  "id": "philip-iii-spain",
+  "person": "Philip",
+  "years": "1578 to 1621",
+  "file": "trail-philip-iii-spain.json",
+  "order": 7.0594
+ },
+ {
+  "id": "philip-iv-spain",
+  "person": "Philip",
+  "years": "1605 to 1665",
+  "file": "trail-philip-iv-spain.json",
+  "order": 7.0596
+ },
+ {
+  "id": "charles-ii-spain",
+  "person": "Charles",
+  "years": "1661 to 1700",
+  "file": "trail-charles-ii-spain.json",
+  "order": 7.0598
+ },
+ {
+  "id": "sancho-iii-navarre",
+  "person": "Sancho",
+  "years": "about 992 to 1035",
+  "file": "trail-sancho-iii-navarre.json",
+  "order": 7.061
+ },
+ {
+  "id": "philip-v-spain",
+  "person": "Philip",
+  "years": "1683 to 1746",
+  "file": "trail-philip-v-spain.json",
+  "order": 7.061
+ },
+ {
+  "id": "ramiro-i-aragon",
+  "person": "Ramiro",
+  "years": "about 1006 to 1063",
+  "file": "trail-ramiro-i-aragon.json",
+  "order": 7.0611
+ },
+ {
+  "id": "sancho-ramirez",
+  "person": "Sancho",
+  "years": "about 1043 to 1094",
+  "file": "trail-sancho-ramirez.json",
+  "order": 7.0612
+ },
+ {
+  "id": "louis-i-spain",
+  "person": "Louis",
+  "years": "1707 to 1724",
+  "file": "trail-louis-i-spain.json",
+  "order": 7.0612
+ },
+ {
+  "id": "peter-i-aragon",
+  "person": "Pedro",
+  "years": "about 1068 to 1104",
+  "file": "trail-peter-i-aragon.json",
+  "order": 7.0613
+ },
+ {
+  "id": "alfonso-i-aragon",
+  "person": "Alfonso",
+  "years": "about 1073 to 1134",
+  "file": "trail-alfonso-i-aragon.json",
+  "order": 7.0614
+ },
+ {
+  "id": "ferdinand-vi",
+  "person": "Ferdinand",
+  "years": "1713 to 1759",
+  "file": "trail-ferdinand-vi.json",
+  "order": 7.0614
+ },
+ {
+  "id": "ramiro-ii-aragon",
+  "person": "Ramiro",
+  "years": "1086 to 1157",
+  "file": "trail-ramiro-ii-aragon.json",
+  "order": 7.0615
+ },
+ {
+  "id": "petronilla",
+  "person": "Petronilla",
+  "years": "1136 to 1173",
+  "file": "trail-petronilla.json",
+  "order": 7.0616
+ },
+ {
+  "id": "charles-iii-spain",
+  "person": "Charles",
+  "years": "1716 to 1788",
+  "file": "trail-charles-iii-spain.json",
+  "order": 7.0616
+ },
+ {
+  "id": "alfonso-ii-aragon",
+  "person": "Alfonso",
+  "years": "1157 to 1196",
+  "file": "trail-alfonso-ii-aragon.json",
+  "order": 7.0617
+ },
+ {
+  "id": "peter-ii-aragon",
+  "person": "Pedro",
+  "years": "1178 to 1213",
+  "file": "trail-peter-ii-aragon.json",
+  "order": 7.0618
+ },
+ {
+  "id": "charles-iv-spain",
+  "person": "Charles",
+  "years": "1748 to 1819",
+  "file": "trail-charles-iv-spain.json",
+  "order": 7.0618
+ },
+ {
+  "id": "james-i-aragon",
+  "person": "James",
+  "years": "1208 to 1276",
+  "file": "trail-james-i-aragon.json",
+  "order": 7.062
+ },
+ {
+  "id": "joseph-bonaparte",
+  "person": "Joseph",
+  "years": "1768 to 1844",
+  "file": "trail-joseph-bonaparte.json",
+  "order": 7.062
+ },
+ {
+  "id": "peter-iii-aragon",
+  "person": "Pedro",
+  "years": "1240 to 1285",
+  "file": "trail-peter-iii-aragon.json",
+  "order": 7.0621
+ },
+ {
+  "id": "alfonso-iii-aragon",
+  "person": "Alfonso",
+  "years": "1265 to 1291",
+  "file": "trail-alfonso-iii-aragon.json",
+  "order": 7.0622
+ },
+ {
+  "id": "ferdinand-vii",
+  "person": "Ferdinand",
+  "years": "1784 to 1833",
+  "file": "trail-ferdinand-vii.json",
+  "order": 7.0622
+ },
+ {
+  "id": "james-ii-aragon",
+  "person": "James",
+  "years": "1267 to 1327",
+  "file": "trail-james-ii-aragon.json",
+  "order": 7.0623
+ },
+ {
+  "id": "alfonso-iv-aragon",
+  "person": "Alfonso",
+  "years": "1299 to 1336",
+  "file": "trail-alfonso-iv-aragon.json",
+  "order": 7.0624
+ },
+ {
+  "id": "isabella-ii",
+  "person": "Isabella",
+  "years": "1830 to 1904",
+  "file": "trail-isabella-ii.json",
+  "order": 7.0624
+ },
+ {
+  "id": "peter-iv-aragon",
+  "person": "Pedro",
+  "years": "1319 to 1387",
+  "file": "trail-peter-iv-aragon.json",
+  "order": 7.0625
+ },
+ {
+  "id": "john-i-aragon",
+  "person": "John",
+  "years": "1350 to 1396",
+  "file": "trail-john-i-aragon.json",
+  "order": 7.0626
+ },
+ {
+  "id": "amadeo-i",
+  "person": "Amadeo",
+  "years": "1845 to 1890",
+  "file": "trail-amadeo-i.json",
+  "order": 7.0626
+ },
+ {
+  "id": "martin-of-aragon",
+  "person": "Martin",
+  "years": "1356 to 1410",
+  "file": "trail-martin-of-aragon.json",
+  "order": 7.0627
+ },
+ {
+  "id": "ferdinand-i-aragon",
+  "person": "Ferdinand",
+  "years": "1380 to 1416",
+  "file": "trail-ferdinand-i-aragon.json",
+  "order": 7.0628
+ },
+ {
+  "id": "alfonso-xii",
+  "person": "Alfonso",
+  "years": "1857 to 1885",
+  "file": "trail-alfonso-xii.json",
+  "order": 7.0628
+ },
+ {
+  "id": "alfonso-v-aragon",
+  "person": "Alfonso",
+  "years": "1396 to 1458",
+  "file": "trail-alfonso-v-aragon.json",
+  "order": 7.0629
+ },
+ {
+  "id": "john-ii-aragon",
+  "person": "John",
+  "years": "1398 to 1479",
+  "file": "trail-john-ii-aragon.json",
+  "order": 7.063
+ },
+ {
+  "id": "ferdinand-ii-aragon",
+  "person": "Ferdinand",
+  "years": "1452 to 1516",
+  "file": "trail-ferdinand-ii-aragon.json",
+  "order": 7.0631
+ },
+ {
+  "id": "alfonso-xiii",
+  "person": "Alfonso",
+  "years": "1886 to 1941",
+  "file": "trail-alfonso-xiii.json",
+  "order": 7.0632
+ },
+ {
+  "id": "babur",
+  "person": "Babur",
+  "years": "1483 to 1530",
+  "file": "trail-babur.json",
+  "order": 7.07
+ },
+ {
+  "id": "afonso-henriques",
+  "person": "Afonso",
+  "years": "1109 to 1185",
+  "file": "trail-afonso-henriques.json",
+  "order": 7.0701
+ },
+ {
+  "id": "sancho-i-portugal",
+  "person": "Sancho",
+  "years": "1154 to 1211",
+  "file": "trail-sancho-i-portugal.json",
+  "order": 7.0702
+ },
+ {
+  "id": "afonso-ii-portugal",
+  "person": "Afonso",
+  "years": "1185 to 1223",
+  "file": "trail-afonso-ii-portugal.json",
+  "order": 7.0703
+ },
+ {
+  "id": "sancho-ii-portugal",
+  "person": "Sancho",
+  "years": "1207 to 1248",
+  "file": "trail-sancho-ii-portugal.json",
+  "order": 7.0704
+ },
+ {
+  "id": "afonso-iii-portugal",
+  "person": "Afonso",
+  "years": "1210 to 1279",
+  "file": "trail-afonso-iii-portugal.json",
+  "order": 7.0705
+ },
+ {
+  "id": "dinis",
+  "person": "Dinis",
+  "years": "1261 to 1325",
+  "file": "trail-dinis.json",
+  "order": 7.0706
+ },
+ {
+  "id": "afonso-iv-portugal",
+  "person": "Afonso",
+  "years": "1291 to 1357",
+  "file": "trail-afonso-iv-portugal.json",
+  "order": 7.0707
+ },
+ {
+  "id": "pedro-i-portugal",
+  "person": "Pedro",
+  "years": "1320 to 1367",
+  "file": "trail-pedro-i-portugal.json",
+  "order": 7.0708
+ },
+ {
+  "id": "fernando-i-portugal",
+  "person": "Fernando",
+  "years": "1345 to 1383",
+  "file": "trail-fernando-i-portugal.json",
+  "order": 7.0709
+ },
+ {
+  "id": "joao-i-portugal",
+  "person": "João",
+  "years": "1357 to 1433",
+  "file": "trail-joao-i-portugal.json",
+  "order": 7.071
+ },
+ {
+  "id": "nuno-alvares-pereira",
+  "person": "Nuno",
+  "years": "1360 to 1431",
+  "file": "trail-nuno-alvares-pereira.json",
+  "order": 7.0711
+ },
+ {
+  "id": "duarte",
+  "person": "Duarte",
+  "years": "1391 to 1438",
+  "file": "trail-duarte.json",
+  "order": 7.0712
+ },
+ {
+  "id": "henry-the-navigator",
+  "person": "Henry",
+  "years": "1394 to 1460",
+  "file": "trail-henry-the-navigator.json",
+  "order": 7.0713
+ },
+ {
+  "id": "afonso-v-portugal",
+  "person": "Afonso",
+  "years": "1432 to 1481",
+  "file": "trail-afonso-v-portugal.json",
+  "order": 7.0714
+ },
+ {
+  "id": "joao-ii-portugal",
+  "person": "João",
+  "years": "1455 to 1495",
+  "file": "trail-joao-ii-portugal.json",
+  "order": 7.0715
+ },
+ {
+  "id": "manuel-i-portugal",
+  "person": "Manuel",
+  "years": "1469 to 1521",
+  "file": "trail-manuel-i-portugal.json",
+  "order": 7.0716
+ },
+ {
+  "id": "joao-iii-portugal",
+  "person": "João",
+  "years": "1502 to 1557",
+  "file": "trail-joao-iii-portugal.json",
+  "order": 7.0717
+ },
+ {
+  "id": "sebastiao",
+  "person": "Sebastião",
+  "years": "1554 to 1578",
+  "file": "trail-sebastiao.json",
+  "order": 7.0718
+ },
+ {
+  "id": "henrique-portugal",
+  "person": "Henrique",
+  "years": "1512 to 1580",
+  "file": "trail-henrique-portugal.json",
+  "order": 7.0719
+ },
+ {
+  "id": "vasco-da-gama",
+  "person": "Vasco da Gama",
+  "years": "about 1469 to 1524",
+  "file": "trail-vasco-da-gama.json",
+  "order": 7.072
+ },
+ {
+  "id": "magellan",
+  "person": "Magellan",
+  "years": "about 1480 to 1521",
+  "file": "trail-magellan.json",
+  "order": 7.0721
+ },
+ {
+  "id": "albuquerque",
+  "person": "Albuquerque",
+  "years": "about 1453 to 1515",
+  "file": "trail-albuquerque.json",
+  "order": 7.0722
+ },
+ {
+  "id": "joao-iv-portugal",
+  "person": "João",
+  "years": "1604 to 1656",
+  "file": "trail-joao-iv-portugal.json",
+  "order": 7.0723
+ },
+ {
+  "id": "afonso-vi-portugal",
+  "person": "Afonso",
+  "years": "1643 to 1683",
+  "file": "trail-afonso-vi-portugal.json",
+  "order": 7.0724
+ },
+ {
+  "id": "pedro-ii-portugal",
+  "person": "Pedro",
+  "years": "1648 to 1706",
+  "file": "trail-pedro-ii-portugal.json",
+  "order": 7.0725
+ },
+ {
+  "id": "joao-v-portugal",
+  "person": "João",
+  "years": "1689 to 1750",
+  "file": "trail-joao-v-portugal.json",
+  "order": 7.0726
+ },
+ {
+  "id": "jose-i-portugal",
+  "person": "José",
+  "years": "1714 to 1777",
+  "file": "trail-jose-i-portugal.json",
+  "order": 7.0727
+ },
+ {
+  "id": "pombal",
+  "person": "Pombal",
+  "years": "1699 to 1782",
+  "file": "trail-pombal.json",
+  "order": 7.0728
+ },
+ {
+  "id": "maria-i-portugal",
+  "person": "Maria",
+  "years": "1734 to 1816",
+  "file": "trail-maria-i-portugal.json",
+  "order": 7.0729
+ },
+ {
+  "id": "joao-vi-portugal",
+  "person": "João",
+  "years": "1767 to 1826",
+  "file": "trail-joao-vi-portugal.json",
+  "order": 7.073
+ },
+ {
+  "id": "miguel-portugal",
+  "person": "Miguel",
+  "years": "1802 to 1866",
+  "file": "trail-miguel-portugal.json",
+  "order": 7.0731
+ },
+ {
+  "id": "maria-ii-portugal",
+  "person": "Maria",
+  "years": "1819 to 1853",
+  "file": "trail-maria-ii-portugal.json",
+  "order": 7.0732
+ },
+ {
+  "id": "pedro-v-portugal",
+  "person": "Pedro",
+  "years": "1837 to 1861",
+  "file": "trail-pedro-v-portugal.json",
+  "order": 7.0733
+ },
+ {
+  "id": "luis-i-portugal",
+  "person": "Luís",
+  "years": "1838 to 1889",
+  "file": "trail-luis-i-portugal.json",
+  "order": 7.0734
+ },
+ {
+  "id": "carlos-i-portugal",
+  "person": "Carlos",
+  "years": "1863 to 1908",
+  "file": "trail-carlos-i-portugal.json",
+  "order": 7.0735
+ },
+ {
+  "id": "humayun",
+  "person": "Humayun",
+  "years": "1508 to 1556",
+  "file": "trail-humayun.json",
+  "order": 7.08
+ },
+ {
+  "id": "gulbadan",
+  "person": "Gulbadan",
+  "years": "1523 to 1603",
+  "file": "trail-gulbadan.json",
+  "order": 7.0805
+ },
+ {
+  "id": "mansingh",
+  "person": "Man Singh",
+  "years": "1550 to 1614",
+  "file": "trail-mansingh.json",
+  "order": 7.081
+ },
+ {
+  "id": "todarmal",
+  "person": "Todar Mal",
+  "years": "1500s to 1589",
+  "file": "trail-todarmal.json",
+  "order": 7.082
+ },
+ {
+  "id": "birbal",
+  "person": "Birbal",
+  "years": "1528 to 1586",
+  "file": "trail-birbal.json",
+  "order": 7.083
+ },
+ {
+  "id": "abulfazl",
+  "person": "Abul Fazl",
+  "years": "1551 to 1602",
+  "file": "trail-abulfazl.json",
+  "order": 7.0835
+ },
+ {
+  "id": "shershah",
+  "person": "Sher Shah",
+  "years": "about 1486 to 1545",
+  "file": "trail-shershah.json",
+  "order": 7.085
+ },
+ {
+  "id": "ranapratap",
+  "person": "Rana Pratap",
+  "years": "1540 to 1597",
+  "file": "trail-ranapratap.json",
+  "order": 7.087
+ },
+ {
+  "id": "arjan",
+  "person": "Arjan",
+  "years": "1563 to 1606",
+  "file": "trail-arjan.json",
+  "order": 7.0885
+ },
+ {
+  "id": "jahangir",
+  "person": "Jahangir",
+  "years": "1569 to 1627",
+  "file": "trail-jahangir.json",
+  "order": 7.09
+ },
+ {
+  "id": "nurjahan",
+  "person": "Nur Jahan",
+  "years": "1577 to 1645",
+  "file": "trail-nurjahan.json",
+  "order": 7.091
+ },
+ {
+  "id": "hargobind",
+  "person": "Hargobind",
+  "years": "1595 to 1644",
+  "file": "trail-hargobind.json",
+  "order": 7.0995
+ },
+ {
+  "id": "shahjahan",
+  "person": "Shah Jahan",
+  "years": "1592 to 1666",
+  "file": "trail-shahjahan.json",
+  "order": 7.1
+ },
+ {
+  "id": "mumtaz",
+  "person": "Mumtaz Mahal",
+  "years": "1593 to 1631",
+  "file": "trail-mumtaz.json",
+  "order": 7.101
+ },
+ {
+  "id": "jahanara",
+  "person": "Jahanara Begam",
+  "years": "1614 to 1681",
+  "file": "trail-jahanara.json",
+  "order": 7.102
+ },
+ {
+  "id": "dara",
+  "person": "Dara Shikoh",
+  "years": "1615 to 1659",
+  "file": "trail-dara.json",
+  "order": 7.103
+ },
+ {
+  "id": "shuja",
+  "person": "Shah Shuja",
+  "years": "1616 to 1661",
+  "file": "trail-shuja.json",
+  "order": 7.104
+ },
+ {
+  "id": "teghbahadur",
+  "person": "Tegh Bahadur",
+  "years": "1621 to 1675",
+  "file": "trail-teghbahadur.json",
+  "order": 7.106
+ },
+ {
+  "id": "aurangzeb",
+  "person": "Aurangzeb",
+  "years": "1618 to 1707",
+  "file": "trail-aurangzeb.json",
+  "order": 7.11
+ },
+ {
+  "id": "gobindsingh",
+  "person": "Gobind Singh",
+  "years": "1666 to 1708",
+  "file": "trail-gobindsingh.json",
+  "order": 7.1115
+ },
+ {
+  "id": "bahadur1",
+  "person": "Bahadur Shah",
+  "years": "1643 to 1712",
+  "file": "trail-bahadur1.json",
+  "order": 7.112
+ },
+ {
+  "id": "bandasingh",
+  "person": "Banda",
+  "years": "1670 to 1716",
+  "file": "trail-bandasingh.json",
+  "order": 7.1125
+ },
+ {
+  "id": "jaisingh1",
+  "person": "Jai Singh of Amber",
+  "years": "1611 to 1667",
+  "file": "trail-jaisingh1.json",
+  "order": 7.113
+ },
+ {
+  "id": "durgadas",
+  "person": "Durgadas",
+  "years": "1638 to 1718",
+  "file": "trail-durgadas.json",
+  "order": 7.114
+ },
+ {
+  "id": "khushal",
+  "person": "Khushal Khan",
+  "years": "1613 to 1689",
+  "file": "trail-khushal.json",
+  "order": 7.115
+ },
+ {
+  "id": "shivaji",
+  "person": "Shivaji",
+  "years": "1627 or 1630 to 1680",
+  "file": "trail-shivaji.json",
+  "order": 7.12
+ },
+ {
+  "id": "sambhaji",
+  "person": "Sambhaji",
+  "years": "1657 to 1689",
+  "file": "trail-sambhaji.json",
+  "order": 7.121
+ },
+ {
+  "id": "rajaram",
+  "person": "Rajaram",
+  "years": "1670 to 1700",
+  "file": "trail-rajaram.json",
+  "order": 7.122
+ },
+ {
+  "id": "tarabai",
+  "person": "Tarabai",
+  "years": "1675 to 1761",
+  "file": "trail-tarabai.json",
+  "order": 7.123
+ },
+ {
+  "id": "shahu",
+  "person": "Shahu",
+  "years": "1682 to 1749",
+  "file": "trail-shahu.json",
+  "order": 7.124
+ },
+ {
+  "id": "bajirao1",
+  "person": "Bajirao",
+  "years": "1700 to 1740",
+  "file": "trail-bajirao1.json",
+  "order": 7.125
+ },
+ {
+  "id": "balajibajirao",
+  "person": "Balaji",
+  "years": "1720 to 1761",
+  "file": "trail-balajibajirao.json",
+  "order": 7.126
+ },
+ {
+  "id": "madhavrao1",
+  "person": "Madhavrao",
+  "years": "1745 to 1772",
+  "file": "trail-madhavrao1.json",
+  "order": 7.127
+ },
+ {
+  "id": "malharrao",
+  "person": "Malhar Rao",
+  "years": "1693 to 1766",
+  "file": "trail-malharrao.json",
+  "order": 7.1271
+ },
+ {
+  "id": "ahilyabai",
+  "person": "Ahilyabai",
+  "years": "1725 to 1795",
+  "file": "trail-ahilyabai.json",
+  "order": 7.1272
+ },
+ {
+  "id": "nanaphadnavis",
+  "person": "Nana",
+  "years": "1742 to 1800",
+  "file": "trail-nanaphadnavis.json",
+  "order": 7.128
+ },
+ {
+  "id": "mahadji",
+  "person": "Mahadji",
+  "years": "1730 to 1794",
+  "file": "trail-mahadji.json",
+  "order": 7.1281
+ },
+ {
+  "id": "begumsamru",
+  "person": "the Begum",
+  "years": "1750 to 1836",
+  "file": "trail-begumsamru.json",
+  "order": 7.1282
+ },
+ {
+  "id": "daulatrao",
+  "person": "Daulatrao",
+  "years": "1779 to 1827",
+  "file": "trail-daulatrao.json",
+  "order": 7.1285
+ },
+ {
+  "id": "bajirao2",
+  "person": "Bajirao",
+  "years": "1775 to 1851",
+  "file": "trail-bajirao2.json",
+  "order": 7.129
+ },
+ {
+  "id": "yashwantrao",
+  "person": "Yashwantrao",
+  "years": "1776 to 1811",
+  "file": "trail-yashwantrao.json",
+  "order": 7.1291
+ },
+ {
+  "id": "ranjitsingh",
+  "person": "Ranjit Singh",
+  "years": "1780 to 1839",
+  "file": "trail-ranjitsingh.json",
+  "order": 7.13
+ },
+ {
+  "id": "nalwa",
+  "person": "Hari Singh",
+  "years": "1791 to 1837",
+  "file": "trail-nalwa.json",
+  "order": 7.131
+ },
+ {
+  "id": "jindkaur",
+  "person": "Jind Kaur",
+  "years": "1817 to 1863",
+  "file": "trail-jindkaur.json",
+  "order": 7.132
+ },
+ {
+  "id": "duleepsingh",
+  "person": "Duleep Singh",
+  "years": "1838 to 1893",
+  "file": "trail-duleepsingh.json",
+  "order": 7.133
+ },
+ {
+  "id": "gulabsingh",
+  "person": "Gulab Singh",
+  "years": "1792 to 1857",
+  "file": "trail-gulabsingh.json",
+  "order": 7.134
+ },
+ {
+  "id": "nasirtalpur",
+  "person": "Nasir Khan",
+  "years": "about 1804 to 1845",
+  "file": "trail-nasirtalpur.json",
+  "order": 7.135
+ },
+ {
+  "id": "muhammadshah",
+  "person": "Muhammad Shah",
+  "years": "1702 to 1748",
+  "file": "trail-muhammadshah.json",
+  "order": 7.14
+ },
+ {
+  "id": "nizamulmulk",
+  "person": "the Nizam",
+  "years": "1671 to 1748",
+  "file": "trail-nizamulmulk.json",
+  "order": 7.141
+ },
+ {
+  "id": "jaisingh2",
+  "person": "Jai Singh",
+  "years": "1688 to 1743",
+  "file": "trail-jaisingh2.json",
+  "order": 7.142
+ },
+ {
+  "id": "shahalam2",
+  "person": "Shah Alam",
+  "years": "1728 to 1806",
+  "file": "trail-shahalam2.json",
+  "order": 7.143
+ },
+ {
+  "id": "shujauddaula",
+  "person": "Shuja-ud-Daula",
+  "years": "1732 to 1775",
+  "file": "trail-shujauddaula.json",
+  "order": 7.144
+ },
+ {
+  "id": "alivardi",
+  "person": "Alivardi",
+  "years": "About 1671 to 1756",
+  "file": "trail-alivardi.json",
+  "order": 7.145
+ },
+ {
+  "id": "sirajuddaula",
+  "person": "Siraj-ud-Daula",
+  "years": "1733 to 1757",
+  "file": "trail-sirajuddaula.json",
+  "order": 7.146
+ },
+ {
+  "id": "mirjafar",
+  "person": "Mir Jafar",
+  "years": "About 1691 to 1765",
+  "file": "trail-mirjafar.json",
+  "order": 7.147
+ },
+ {
+  "id": "mirqasim",
+  "person": "Mir Qasim",
+  "years": "About 1720 to 1777",
+  "file": "trail-mirqasim.json",
+  "order": 7.148
+ },
+ {
+  "id": "chandasahib",
+  "person": "Chanda Sahib",
+  "years": "Died 1752",
+  "file": "trail-chandasahib.json",
+  "order": 7.149
+ },
+ {
+  "id": "rangapillai",
+  "person": "Ranga Pillai",
+  "years": "1709 to 1761",
+  "file": "trail-rangapillai.json",
+  "order": 7.1491
+ },
+ {
+  "id": "martanda",
+  "person": "Martanda Varma",
+  "years": "1706 to 1758",
+  "file": "trail-martanda.json",
+  "order": 7.1492
+ },
+ {
+  "id": "haidarali",
+  "person": "Haidar Ali",
+  "years": "About 1721 to 1782",
+  "file": "trail-haidarali.json",
+  "order": 7.1493
+ },
+ {
+  "id": "tipusultan",
+  "person": "Tipu",
+  "years": "1750 to 1799",
+  "file": "trail-tipusultan.json",
+  "order": 7.1494
+ },
+ {
+  "id": "deanmahomet",
+  "person": "Dean Mahomet",
+  "years": "1759 to 1851",
+  "file": "trail-deanmahomet.json",
+  "order": 7.1501
+ },
+ {
+  "id": "abutaleb",
+  "person": "Abu Taleb Khan",
+  "years": "1752 to 1806",
+  "file": "trail-abutaleb.json",
+  "order": 7.1502
+ },
+ {
+  "id": "lutfullah",
+  "person": "Lutfullah",
+  "years": "Born 1802",
+  "file": "trail-lutfullah.json",
+  "order": 7.1503
+ },
+ {
+  "id": "wajidalishah",
+  "person": "Wajid Ali Shah",
+  "years": "1822 to 1887",
+  "file": "trail-wajidalishah.json",
+  "order": 7.16
+ },
+ {
+  "id": "bahadurshah2",
+  "person": "Bahadur Shah II",
+  "years": "1775 to 1862",
+  "file": "trail-bahadurshah2.json",
+  "order": 7.1601
+ },
+ {
+  "id": "lakshmibai",
+  "person": "Lakshmibai",
+  "years": "About 1828 to 1858",
+  "file": "trail-lakshmibai.json",
+  "order": 7.1602
+ },
+ {
+  "id": "hazratmahal",
+  "person": "Hazrat Mahal",
+  "years": "About 1820 to 1879",
+  "file": "trail-hazratmahal.json",
+  "order": 7.1603
+ },
+ {
+  "id": "nanasahib",
+  "person": "Nana Sahib",
+  "years": "Born 1824, lost in Nepal in 1859",
+  "file": "trail-nanasahib.json",
+  "order": 7.1604
+ },
+ {
+  "id": "tantiatope",
+  "person": "Tantia Tope",
+  "years": "About 1812 to 1859",
+  "file": "trail-tantiatope.json",
+  "order": 7.1605
+ },
+ {
+  "id": "kunwarsingh",
+  "person": "Kunwar Singh",
+  "years": "About 1777 to 1858",
+  "file": "trail-kunwarsingh.json",
+  "order": 7.1606
+ },
+ {
+  "id": "rammohunroy",
+  "person": "Rammohun Roy",
+  "years": "1772 to 1833",
+  "file": "trail-rammohunroy.json",
+  "order": 7.17
+ },
+ {
+  "id": "dwarkanath",
+  "person": "Dwarkanath Tagore",
+  "years": "1794 to 1846",
+  "file": "trail-dwarkanath.json",
+  "order": 7.1701
+ },
+ {
+  "id": "debendranath",
+  "person": "Debendranath Tagore",
+  "years": "1817 to 1905",
+  "file": "trail-debendranath.json",
+  "order": 7.1702
+ },
+ {
+  "id": "vidyasagar",
+  "person": "Ishwar Chandra Vidyasagar",
+  "years": "1820 to 1891",
+  "file": "trail-vidyasagar.json",
+  "order": 7.1703
+ },
+ {
+  "id": "keshubsen",
+  "person": "Keshub Chunder Sen",
+  "years": "1838 to 1884",
+  "file": "trail-keshubsen.json",
+  "order": 7.1704
+ },
+ {
+  "id": "syedahmadkhan",
+  "person": "Syed Ahmad Khan",
+  "years": "1817 to 1898",
+  "file": "trail-syedahmadkhan.json",
+  "order": 7.1705
+ },
+ {
+  "id": "ramakrishna",
+  "person": "Ramakrishna",
+  "years": "1836 to 1886",
+  "file": "trail-ramakrishna.json",
+  "order": 7.171
+ },
+ {
+  "id": "dayananda",
+  "person": "Dayananda Saraswati",
+  "years": "1824 to 1883",
+  "file": "trail-dayananda.json",
+  "order": 7.1711
+ },
+ {
+  "id": "vivekananda",
+  "person": "Vivekananda",
+  "years": "1863 to 1902",
+  "file": "trail-vivekananda.json",
+  "order": 7.1712
+ },
+ {
+  "id": "naoroji",
+  "person": "Dadabhai Naoroji",
+  "years": "1825 to 1917",
+  "file": "trail-naoroji.json",
+  "order": 7.18
+ },
+ {
+  "id": "ranade",
+  "person": "Mahadev Govind Ranade",
+  "years": "1842 to 1901",
+  "file": "trail-ranade.json",
+  "order": 7.1801
+ },
+ {
+  "id": "ramabai",
+  "person": "Pandita Ramabai",
+  "years": "1858 to 1922",
+  "file": "trail-ramabai.json",
+  "order": 7.1802
+ },
+ {
+  "id": "anandibai",
+  "person": "Anandibai Joshee",
+  "years": "1865 to 1887",
+  "file": "trail-anandibai.json",
+  "order": 7.1803
+ },
+ {
+  "id": "torudutt",
+  "person": "Toru Dutt",
+  "years": "1856 to 1877",
+  "file": "trail-torudutt.json",
+  "order": 7.1804
+ },
+ {
+  "id": "malabari",
+  "person": "Behramji Malabari",
+  "years": "1853 to 1912",
+  "file": "trail-malabari.json",
+  "order": 7.1805
+ },
+ {
+  "id": "tata",
+  "person": "Jamsetji Tata",
+  "years": "1839 to 1904",
+  "file": "trail-tata.json",
+  "order": 7.1806
+ },
+ {
+  "id": "tilak",
+  "person": "Bal Gangadhar Tilak",
+  "years": "1856 to 1920",
+  "file": "trail-tilak.json",
+  "order": 7.1807
+ }
+]

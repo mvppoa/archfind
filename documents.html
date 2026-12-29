@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Archeology Mapper: the documents</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="people.css">
+<style>#books li{margin:.45em 0}#books{max-width:60em;padding:0 1.5em 3em}label{margin-right:1em}</style>
+</head>
+<body>
+<header>
+  <h1>Documents</h1>
+  <nav aria-label="Other pages"><a href="people.html">Great people</a><a href="day.html">Day view</a><a href="index.html#trail">Whole trails</a><a href="sea.html">Sea routes</a><a href="index.html">Old maps</a></nav>
+</header>
+<main id="books">
+  <p>The sources behind the trails, each linked to the place where it can be read online.</p>
+  <p><label>Whose documents <select id="who"><option value="">Everybody</option></select></label><label>Title <input id="q" type="search"></label></p>
+  <p id="n" aria-live="polite"></p><ul id="list"></ul>
+</main>
+<script type="module">
+const $ = (s) => document.querySelector(s), [B, R] = await Promise.all(['documents.json', 'people.json'].map((f) => fetch(f).then((r) => r.json())))
+for (const p of R.people) $('#who').add(new Option(p.name, p.id))
+const read = () => { $('#who').value = (new URLSearchParams(location.hash.slice(1)).get('who') || '').split(',')[0]; draw() }
+const draw = () => { const w = $('#who').value, q = $('#q').value.toLowerCase(), l = B.filter((b) => (!w || b.who.includes(w)) && b.title.toLowerCase().includes(q))
+  $('#n').textContent = `${l.length} ${l.length === 1 ? 'document' : 'documents'}`
+  $('#list').replaceChildren(...l.map((b) => { const li = document.createElement('li'), a = document.createElement('a'); a.href = b.url; a.target = '_blank'; a.rel = 'noopener'; a.textContent = b.title; li.append(a, b.date ? ` (${b.date})` : ''); return li })) }
+$('#who').onchange = () => { history.replaceState(null, '', $('#who').value ? '#who=' + $('#who').value : location.pathname); draw() }
+$('#q').oninput = draw; addEventListener('hashchange', read); read()
+</script>
+</body>
+</html>

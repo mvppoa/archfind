@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Archeology Mapper: the day view</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="vendor/maplibre/maplibre-gl.css">
+<link rel="stylesheet" href="day.css">
+<script type="importmap">{"imports":{"maplibre-gl":"./vendor/maplibre/maplibre-gl.mjs"}}</script>
+</head>
+<body>
+<header>
+  <a class="back" href="index.html#trail/alfred" title="The screen with the whole trail, the old maps and the layers" data-tr="‹ Whole trail" data-tr-title="The screen with the whole trail, the old maps and the layers">‹ Whole trail</a>
+  <a class="to" id="people" href="people.html" title="Everybody on this site by nation, and what links them" data-tr="Great people" data-tr-title="Everybody on this site by nation, and what links them">Great people</a>
+  <a class="to" id="docs" href="documents.html" title="Search the documents of this trail" data-tr="Documents" data-tr-title="Search the documents of this trail">Documents</a>
+  <div class="q"><input id="who" type="search" placeholder="Add a person: ethel, guthrum, burgred" autocomplete="off" aria-label="Type the name of a person to follow" data-tr-label="Type the name of a person to follow">
+    <div id="drop" hidden></div></div>
+  <div id="chips" aria-label="People followed" data-tr-label="People followed"></div>
+  <div class="seg" id="langs" role="group" aria-label="Language" data-tr-label="Language" hidden></div>
+  <div class="seg" id="views" role="tablist" aria-label="How to show it" data-tr-label="How to show it"><button type="button" role="tab" data-view="map" data-tr="Map">Map</button><button type="button" role="tab" data-view="table" data-tr="Evidence table">Evidence table</button><button type="button" role="tab" data-view="story" data-tr="Story">Story</button><button type="button" role="tab" data-view="finds" data-tr="Possible finds" hidden>Possible finds</button></div>
+</header>
+<main>
+  <div id="map" aria-label="Map" data-tr-label="Map"></div>
+  <aside id="card" aria-live="polite"></aside>
+  <section id="table" hidden></section>
+  <section id="story" hidden></section>
+</main>
+<footer>
+  <div id="bar">
+    <button type="button" class="btn" data-go="prev" title="The record before this day, of anyone followed" data-tr-title="The record before this day, of anyone followed" data-tr="◀ Earlier record">◀ Earlier record</button>
+    <button type="button" class="btn sm" data-step="-1" title="One day back (left arrow)" data-tr-title="One day back (left arrow)">−</button>
+    <input id="date" type="text" aria-label="The day shown. Type a day to go to it" autocomplete="off" spellcheck="false">
+    <button type="button" class="btn sm" data-step="1" title="One day on (right arrow)" data-tr-title="One day on (right arrow)">+</button>
+    <button type="button" class="btn" data-go="next" title="The next record after this day, of anyone followed" data-tr-title="The next record after this day, of anyone followed" data-tr="Later record ▶">Later record ▶</button>
+    <button type="button" class="btn play" id="play" title="Let the days run (space bar)" data-tr-title="Let the days run (space bar)" data-tr="▶ Play">▶ Play</button>
+    <span class="key"><span><i class="k1"></i><span data-tr="day known">day known</span></span><span><i class="k2"></i><span data-tr="known to a range">known to a range</span></span><span><i class="k3"></i><span data-tr="no record">no record</span></span></span>
+    <div class="seg" id="zoom" role="tablist" aria-label="How much time the band shows" data-tr-label="How much time the band shows"><button type="button" data-zoom="life" data-tr="Life">Life</button><button type="button" data-zoom="year" data-tr="Year">Year</button><button type="button" data-zoom="months" data-tr="Months">Months</button><button type="button" data-zoom="days" data-tr="Days">Days</button><button type="button" data-zoom="hours" data-tr="Hours" hidden>Hours</button></div>
+  </div>
+  <svg id="tl" role="img" aria-label="Time band: one lane for each person followed. Click or drag to choose a day." data-tr-label="Time band: one lane for each person followed. Click or drag to choose a day."></svg>
+</footer>
+<script type="module" src="day.js"></script>
+</body>
+</html>
