@@ -82,5 +82,5 @@ const tip = $('#tip'), show = (e) => { const t = e.target.closest?.('[data-tip]'
 document.addEventListener('mousemove', show); document.addEventListener('focusin', show)
 window.addEventListener('popstate', () => { read(); draw() }); window.addEventListener('hashchange', () => { read(); draw() })
 read(); draw()
-const FRESH = 'pages-of-2026-12-29'
+const FRESH = 'pages-of-2026-12-30'
 try { if (!localStorage.getItem(FRESH)) { await Promise.all(['index.html', 'day.html', 'day.js', 'day.css', 'trail.js', 'app.js', 'style.css', 'daylogic.mjs', 'finds.mjs', 'finder.mjs', 'people.mjs', 'lang.mjs', 'diary.mjs', 'hours.mjs', 'trails.json', ...P.map((p) => `trail-${p.id}.json`)].map((f) => fetch(f, { cache: 'reload' }))); localStorage.setItem(FRESH, '1') } } catch { /* the pages still work: they are asked for anew by themselves */ }

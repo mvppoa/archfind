@@ -4,7 +4,7 @@ import { search, present, days, records, dayNo, isoOf, addDays, weekday, sunday,
 import { setLanguage, setWoman, say, pickLanguage, translatePage, tr, kept, amount, NAMES } from './lang.mjs'
 import { hoursOf, clock, readHour } from './hours.mjs'
 import { diaryOf } from './diary.mjs'
-import { findsOf, knownTo } from './finds.mjs'
+import { findsOf, knownTo, checked, UNCHECKED } from './finds.mjs'
 import { greatHere, borrowed, joined, pick, countries } from './people.mjs'
 
 const $ = (s, el = document) => el.querySelector(s)
@@ -260,7 +260,7 @@ function findItem(p) {
   return `<article class="find${on ? ' on' : p.d === st.day ? ' day' : ''}" data-place="${p.id}"><button type="button" data-find="${p.id}" aria-expanded="${on}">${dotOf(p.look)}<b>${esc(p.name)}</b><small>${{ year: yearName(p.d.slice(0, 4)), month: monthYear(p.d), day: words(p.d) }[knownTo(p.d, T.stops)]}</small>${pips(p)}</button>${!on ? '' : `<div class="in">
     <p>${esc(p.why)}</p>${p.quotes.map((q) => `<q lang="${q.lang}">${esc(q.q)}</q>${inEnglish(q.tr)}<cite><a href="${esc(q.url)}" target="_blank" rel="noopener">${esc(q.short)}</a>${q.page ? ', ' + esc(q.page) : ''}</cite>`).join('')}
     <dl class="six"><dt>${tr('Reasons for')}: ${p.for}</dt><dd>${reasons(p.plus)}</dd><dt>${tr('Reasons against')}: ${p.against}</dt><dd>${reasons(p.minus)}</dd>
-    <dt>${tr('Known today')}</dt><dd>${esc(p.now)}${p.pages.map((x) => `<cite><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a>${x.opened ? '' : ` (${tr('only the summary of a web search was read')})`}</cite>`).join('')}</dd>${registered(p)}</dl>
+    <dt>${tr('Known today')}</dt><dd>${esc(p.now)}${p.pages.map((x) => `<cite><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a>${checked(x) ? ` (${tr(checked(x))})` : ''}</cite>`).join('')}${p.unchecked ? `<cite>${tr(UNCHECKED)}</cite>` : ''}</dd>${registered(p)}</dl>
     <p class="soft">${esc(p.kindName)}. ${zoneWords(p)}</p><p><span class="jump" role="link" tabindex="0" data-day="${p.d}">${tr('See this day on the map: {day}', { day: words(p.d) })}</span></p></div>`}</article>`
 }
 function drawFinds() {
