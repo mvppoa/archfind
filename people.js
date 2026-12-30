@@ -2,7 +2,8 @@ import { pick, countries, byNation, linkOf, linksOf, together, atYear, when } fr
 import { words } from './daylogic.mjs'
 const $ = (s) => document.querySelector(s), esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]))
 const load = async (f) => (await fetch(f)).json()
-const [R, L] = await Promise.all([load('people.json'), load('links.json')])
+const R = await load('people.json'), kept = {}
+let L = []
 const P = R.people, by = Object.fromEntries(P.map((p) => [p.id, p])), st = { nation: '', q: '', a: null, b: null, all: false }
 const n_ = (n, w, more = w + 's') => `${n} ${n === 1 ? w : more}`
 
@@ -67,7 +68,12 @@ function two(a, b) {
     ${x.days.length ? `<h3>Days and places they share</h3><p class="soft"><span class="k both"></span>both on record at one place, within five miles&ensp; <span class="k named"></span>a record of one that names the other</p><table><tbody>${few.map(list).join('')}</tbody></table>${few.length < x.days.length ? `<button type="button" class="more" data-all>Show all ${x.days.length}</button>` : ''}` : ''}
     ${x.people.length ? `<h3>People known to both</h3><table><thead><tr><th>Name</th><th>Who</th><th class="n">Records with ${esc(A.name)}</th><th class="n">With ${esc(B.name)}</th></tr></thead><tbody>${x.people.map((p) => `<tr><td><a href="day.html#trail=${a}&who=${a},${esc(p.a)}">${esc(p.name)}</a></td><td>${esc(p.role)}</td><td class="n">${p.na}</td><td class="n">${p.nb}</td></tr>`).join('')}</tbody></table>` : ''}`
 }
-function draw() { drawList(); $('#links').innerHTML = st.b ? two(st.a, st.b) : st.a ? one(st.a) : all(); if ($('#q').value !== st.q) $('#q').value = st.q }
+async function draw() {
+  drawList(); const a = st.a
+  if (a && !kept[a]) { $('#links').innerHTML = '<p class="soft">Loading the links…</p>'; try { kept[a] = await load(`links/${a}.json`) } catch { if (st.a === a) $('#links').innerHTML = '<p>The links could not be loaded. Please choose the person again.</p>'; return } }
+  if (st.a !== a) return
+  L = kept[a] || []; $('#links').innerHTML = st.b ? two(st.a, st.b) : st.a ? one(st.a) : all(); if ($('#q').value !== st.q) $('#q').value = st.q
+}
 
 document.addEventListener('click', (e) => {
   const d = e.target.closest('[data-nation],[data-a],[data-b],[data-all],[data-clear]')?.dataset
@@ -82,5 +88,3 @@ const tip = $('#tip'), show = (e) => { const t = e.target.closest?.('[data-tip]'
 document.addEventListener('mousemove', show); document.addEventListener('focusin', show)
 window.addEventListener('popstate', () => { read(); draw() }); window.addEventListener('hashchange', () => { read(); draw() })
 read(); draw()
-const FRESH = 'pages-of-2026-12-30'
-try { if (!localStorage.getItem(FRESH)) { await Promise.all(['index.html', 'day.html', 'day.js', 'day.css', 'trail.js', 'app.js', 'style.css', 'daylogic.mjs', 'finds.mjs', 'finder.mjs', 'people.mjs', 'lang.mjs', 'diary.mjs', 'hours.mjs', 'trails.json', ...P.map((p) => `trail-${p.id}.json`)].map((f) => fetch(f, { cache: 'reload' }))); localStorage.setItem(FRESH, '1') } } catch { /* the pages still work: they are asked for anew by themselves */ }

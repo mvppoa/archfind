@@ -23,7 +23,7 @@ const CHURCH = T.church !== false, HAN = !!T.roman?.own
 const HR = T.hours ? hoursOf(T.hours) : null, KM = T.units === 'km', OWN = !T.roman?.own && T.hours?.own !== false
 const DI = T.diary ? diaryOf(await load(T.diary), LANG) : null
 if (DI?.taken) { const e = document.querySelector('.key [data-tr="known to a range"]'); e.removeAttribute('data-tr'); e.textContent = tr('place assumed, or known to a range') }
-const GREAT = await load('people.json'), KIN = await load('links.json'), ME = GREAT.people.find((p) => p.id === T.id)
+const GREAT = await load('people.json'), ME = GREAT.people.find((p) => p.id === T.id), KIN = ME ? await load(`links/${ME.id}.json`) : []
 const FINDS = T.finds || ME?.finds_file, FI = FINDS ? findsOf(await load(FINDS), LANG) : null
 const LEAD = T.lead?.id || 'alfred', LEADNAME = T.lead?.name || 'Alfred'
 const NOT_ASKED = trailNote(TRAILS, ASKED, T.id, LEADNAME)
