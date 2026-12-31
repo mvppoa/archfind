@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Archeology Mapper: the trails of great people</title>
+<meta name="description" content="Follow kings, explorers and thinkers from birth to death on the map: each place with its source, the likely roads, and where finds may still lie.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Archeology Mapper">
+<meta property="og:title" content="Archeology Mapper: the trails of great people">
+<meta property="og:description" content="Follow kings, explorers and thinkers from birth to death on the map: each place with its source, the likely roads, and where finds may still lie.">
+<meta property="og:url" content="https://mvppoa.github.io/archfind/">
+<meta property="og:image" content="https://mvppoa.github.io/archfind/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A world map with the travels of historical figures drawn on it">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="vendor/maplibre/maplibre-gl.css">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"maplibre-gl":"./vendor/maplibre/maplibre-gl.mjs"}}</script>
+</head>
+<body>
+<aside id="panel">
+  <div class="find-one"><label for="q" data-tr="Find a person">Find a person</label>
+    <input id="q" type="search" placeholder="Name or country: Alfred, Brazil" data-tr-placeholder="Name or country: Alfred, Brazil" autocomplete="off" spellcheck="false">
+    <div id="found" hidden></div></div>
+  <div id="body"></div>
+</aside>
+<main><div id="map" aria-label="Map" data-tr-label="Map"></div></main>
+<script type="module" src="app.js"></script>
+</body>
+</html>

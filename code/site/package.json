@@ -1,0 +1,19 @@
+{
+  "name": "site",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "@allmaps/maplibre": "^1.0.0-beta.44",
+    "esbuild": "^0.28.2",
+    "maplibre-gl": "^6.23.1",
+    "openseadragon": "^6.1.1"
+  }
+}

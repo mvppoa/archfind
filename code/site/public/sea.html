@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Archeology Mapper: crossing the sea, age by age</title>
+<meta name="description" content="How ships crossed between Britain and the continent, from the Romans to the Normans, route by route.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Archeology Mapper">
+<meta property="og:title" content="Archeology Mapper: crossing the sea, age by age">
+<meta property="og:description" content="How ships crossed between Britain and the continent, from the Romans to the Normans, route by route.">
+<meta property="og:url" content="https://mvppoa.github.io/archfind/sea.html">
+<meta property="og:image" content="https://mvppoa.github.io/archfind/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A world map with the travels of historical figures drawn on it">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="vendor/maplibre/maplibre-gl.css">
+<link rel="stylesheet" href="sea.css">
+<script type="importmap">{"imports":{"maplibre-gl":"./vendor/maplibre/maplibre-gl.mjs"}}</script>
+</head>
+<body>
+<header>
+  <a class="back" href="index.html#trail/william" title="The screen with the trails and the layers">‹ Trails</a>
+  <strong class="ttl">Crossing the sea</strong>
+  <div class="seg" id="ages" role="tablist" aria-label="Which age to show"></div>
+  <div class="seg" id="views" role="tablist" aria-label="How to show it"><button type="button" role="tab" data-view="map">Map</button><button type="button" role="tab" data-view="compare">Side by side</button></div>
+</header>
+<main>
+  <div id="map" aria-label="Map"></div>
+  <div id="legend" aria-label="What the signs on the map mean"></div>
+  <aside id="card" aria-live="polite"></aside>
+  <section id="compare" hidden></section>
+</main>
+<script type="module" src="sea.js"></script>
+</body>
+</html>

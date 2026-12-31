@@ -1,0 +1,303 @@
+charlemagne | 0814-01-28 | Ponthion | Aachen | 53 | 11 | 0
+louis-pious | 0840-06-20 | Chasseneuil | Metz | 43 | 8 | 0
+charles-bald | 0877-10-06 | Frankfurt | Nantua | 40 | 8 | 0
+louis-stammerer | 0879-04-10 | Reims | Compiègne | 9 | 5 | 0
+louis-iii | 0882-08-05 | Compiègne | Saint-Denis | 12 | 5 | 0
+carloman-ii | 0884-12-06 | Ferrières-en-Gâtinais | Saint-Denis | 11 | 5 | 0
+charles-fat | 0888-01-13 | The Ries, by Nördlingen | the Reichenau | 30 | 9 | 0
+odo | 0898-01-01 | Paris | Saint-Denis | 16 | 6 | 0
+charles-simple | 0929-10-07 | Reims | Péronne | 22 | 9 | 0
+robert-i | 0923-06-15 | Paris | Soissons | 12 | 5 | 0
+rudolph | 0936-01-14 | Soissons | Sens | 25 | 9 | 0
+louis-iv | 0954-09-10 | Winchester | Reims | 45 | 9 | 1
+lothair-france | 0986-03-02 | Laon | Reims | 29 | 8 | 0
+louis-v | 0987-05-21 | Compiègne | Compiègne | 11 | 5 | 0
+hugh-capet | 0996-10-24 | Paris | Saint-Denis | 14 | 7 | 0
+robert-ii | 1031-07-20 | Orléans | Melun | 45 | 8 | 0
+henry-i-france | 1060-08-04 | Reims | Vitry-aux-Loges | 12 | 5 | 0
+philip-i | 1108-07-29 | Reims | Saint-Benoît-sur-Loire | 36 | 7 | 0
+louis-vi | 1137-08-01 | Saint-Denis | Paris | 84 | 8 | 2
+louis-vii | 1180-09-18 | Paris | Barbeau | 55 | 8 | 4
+philip-ii-augustus | 1223-07-14 | Paris | Saint-Denis | 139 | 8 | 3
+louis-viii | 1226-11-08 | Paris | Montpensier | 47 | 7 | 4
+louis-ix | 1270-08-25 | Poissy | Carthage | 179 | 9 | 5
+philip-iii | 1285-10-05 | Poissy | Perpignan | 245 | 6 | 2
+philip-iv | 1314-11-29 | Fontainebleau | Fontainebleau | 548 | 7 | 0
+louis-x | 1316-06-05 | Paris | Vincennes | 60 | 5 | 0
+philip-v | 1322-01-03 | Lyon | Longchamp | 275 | 5 | 0
+charles-iv | 1328-02-01 | Creil | Vincennes | 102 | 5 | 0
+philip-vi | 1350-08-22 | Crépy-en-Valois | Nogent-le-Roi | 29 | 7 | 0
+john-ii | 1364-04-08 | Le Mans | The Savoy | 30 | 7 | 3
+charles-v | 1380-09-16 | Vincennes | Beauté-sur-Marne | 98 | 9 | 0
+charles-vi | 1422-10-21 | Saint-Pol | Saint-Pol | 129 | 7 | 0
+charles-vii | 1461-07-22 | Saint-Pol | Mehun-sur-Yèvre | 51 | 10 | 0
+joan-of-arc | 1431-05-30 | Domrémy | Rouen | 57 | 11 | 0
+du-guesclin | 1380-07-13 | Broons | Châteauneuf-de-Randon | 31 | 8 | 0
+louis-xi | 1483-08-30 | Bourges | Plessis-lès-Tours | 627 | 9 | 0
+charles-viii | 1498-04-07 | Amboise | Amboise | 302 | 7 | 0
+louis-xii | 1515-01-01 | Blois | the Tournelles, Paris | 32 | 7 | 0
+francis-i | 1547-03-01 | Cognac | Saint-Denis | 483 | 9 | 2
+henry-ii-france | 1559-07-01 | Saint-Germain-en-Laye | the Tournelles, Paris | 16 | 6 | 0
+francis-ii-france | 1560-11-16 | Fontainebleau | Orléans | 12 | 5 | 0
+charles-ix | 1574-05-30 | Saint-Germain-en-Laye | Vincennes | 21 | 7 | 0
+henry-iii-france | 1589-08-02 | Fontainebleau | Saint-Cloud | 15 | 6 | 0
+catherine-de-medici | 1588-12-23 | Florence | Blois | 550 | 8 | 1
+henry-iv-france | 1610-05-14 | Pau | Paris | 302 | 9 | 0
+louis-xiii | 1643-05-14 | Fontainebleau | Saint-Germain-en-Laye | 125 | 6 | 0
+richelieu | 1642-12-04 | Paris | Palais-Cardinal, Paris | 17 | 5 | 0
+champlain | 1635-12-25 | Brouage | Québec | 24 | 7 | 12
+louis-xiv | 1715-09-01 | Saint-Germain-en-Laye | Saint-Denis | 540 | 9 | 0
+louis-xv | 1774-05-10 | Versailles | Saint-Denis | 19 | 8 | 0
+louis-xvi | 1793-01-21 | Versailles | the Place de la Révolution | 20 | 7 | 1
+marie-antoinette | 1793-10-16 | Vienna | the Place de la Révolution | 20 | 7 | 0
+napoleon | 1821-05-05 | Ajaccio | Longwood | 264 | 22 | 8
+louis-xviii | 1824-09-16 | Versailles | Saint-Denis | 26 | 7 | 4
+charles-x | 1836-11-06 | Versailles | Castagnavizza | 23 | 8 | 7
+louis-philippe | 1850-08-26 | Palais-Royal, Paris | Dreux | 40 | 6 | 15
+napoleon-iii | 1873-01-09 | Paris | Farnborough | 40 | 7 | 13
+alfonso-ii-asturias | 0842-03-20 | Oviedo | Oviedo | 13 | 5 | 0
+ramiro-i-asturias | 0850-02-01 | Bardulia, the old Castile | Oviedo | 10 | 5 | 0
+ordono-i | 0866-05-27 | Oviedo | Oviedo | 10 | 6 | 0
+alfonso-iii-asturias | 0910-12-20 | Lugo | Astorga | 25 | 10 | 0
+garcia-i-leon | 0914-01-01 | Zamora | León | 8 | 8 | 0
+ordono-ii | 0924-05-01 | Santiago de Compostela | León | 16 | 9 | 0
+fruela-ii | 0925-07-01 | Oviedo | León | 8 | 7 | 0
+alfonso-iv | 0933-08-01 | León | Ruiforco de Torío | 9 | 5 | 0
+ramiro-ii-leon | 0951-01-05 | Viseu | León | 16 | 10 | 0
+ordono-iii | 0956-08-01 | León | León | 9 | 5 | 0
+sancho-i-leon | 0966-12-01 | León | León | 12 | 8 | 0
+ordono-iv | 0962-11-01 | Santiago de Compostela | Córdoba | 9 | 6 | 0
+ramiro-iii | 0985-06-26 | León | Destriana | 11 | 8 | 0
+bermudo-ii | 0999-09-01 | Santiago de Compostela | Villabuena, in the Bierzo | 16 | 10 | 0
+alfonso-v-leon | 1028-08-07 | León | León | 12 | 7 | 0
+bermudo-iii | 1037-09-04 | León | León | 9 | 6 | 0
+abd-al-rahman-ii | 0852-09-22 | Toledo | Córdoba | 18 | 7 | 0
+abd-al-rahman-iii | 0961-10-16 | Córdoba | Córdoba | 23 | 11 | 0
+al-hakam-ii | 0976-10-01 | Córdoba | Córdoba | 16 | 6 | 0
+almanzor | 1002-08-07 | Turrush, near Algeciras | Medinaceli | 28 | 11 | 0
+ferdinand-i-leon | 1065-12-27 | Burgos | León | 17 | 6 | 0
+sancho-ii-castile | 1072-10-07 | Atapuerca | Oña | 15 | 6 | 0
+alfonso-vi | 1109-06-30 | León | Sahagún | 31 | 8 | 0
+el-cid | 1099-07-10 | Vivar | San Pedro de Cardeña | 26 | 8 | 0
+urraca-leon | 1126-03-08 | Toledo | Saldaña | 20 | 7 | 0
+alfonso-vii | 1157-08-21 | Santiago de Compostela | Toledo | 27 | 8 | 0
+sancho-iii-castile | 1158-08-31 | Toledo | Toledo | 13 | 5 | 0
+ferdinand-ii-leon | 1188-01-22 | Almería | Santiago de Compostela | 17 | 7 | 0
+alfonso-ix | 1230-09-24 | Zamora | Santiago de Compostela | 20 | 7 | 0
+alfonso-viii | 1214-10-05 | Soria | Las Huelgas, Burgos | 30 | 8 | 0
+henry-i-castile | 1217-06-06 | Valladolid | Las Huelgas, Burgos | 16 | 5 | 0
+berengaria-castile | 1246-11-08 | Burgos | Las Huelgas, Burgos | 23 | 6 | 0
+ferdinand-iii | 1252-05-30 | Zamora | Seville | 37 | 8 | 0
+alfonso-x | 1284-04-04 | Toledo | Seville | 54 | 8 | 0
+sancho-iv | 1295-04-25 | Valladolid | Toledo | 40 | 6 | 0
+ferdinand-iv | 1312-09-07 | Seville | Jaén | 109 | 8 | 0
+sancho-iii-navarre | 1035-10-18 | Leyre | Oña | 15 | 6 | 0
+ramiro-i-aragon | 1063-05-08 | Nájera | San Juan de la Peña | 12 | 6 | 0
+sancho-ramirez | 1094-06-04 | San Juan de la Peña | San Juan de la Peña | 15 | 7 | 0
+peter-i-aragon | 1104-09-28 | Monzón | San Juan de la Peña | 12 | 6 | 0
+alfonso-i-aragon | 1134-09-07 | Alcoraz, by Huesca | Montearagón | 28 | 9 | 0
+ramiro-ii-aragon | 1157-08-16 | Montearagón | Huesca | 15 | 5 | 0
+petronilla | 1173-10-13 | Huesca | Barcelona | 10 | 5 | 0
+alfonso-ii-aragon | 1196-04-25 | Huesca | Perpignan | 14 | 6 | 0
+peter-ii-aragon | 1213-09-13 | Zaragoza | Sijena | 15 | 6 | 0
+james-i-aragon | 1276-07-27 | Montpellier | Poblet | 29 | 9 | 3
+peter-iii-aragon | 1285-11-11 | Montpellier | Santes Creus | 24 | 8 | 6
+alfonso-iii-aragon | 1291-06-18 | Peralada | Barcelona | 14 | 6 | 5
+james-ii-aragon | 1327-11-02 | Palermo | Santes Creus | 20 | 8 | 8
+alfonso-iv-aragon | 1336-01-24 | Naples | Lleida | 15 | 7 | 2
+peter-iv-aragon | 1387-01-05 | Balaguer | Poblet | 20 | 8 | 4
+john-i-aragon | 1396-05-19 | Perpignan | Poblet | 12 | 5 | 0
+martin-of-aragon | 1410-05-31 | Port Fangós | Poblet | 15 | 7 | 3
+ferdinand-i-aragon | 1416-04-02 | Toledo | Poblet | 13 | 6 | 0
+alfonso-v-aragon | 1458-06-27 | Medina del Campo | Naples | 23 | 6 | 8
+john-ii-aragon | 1479-01-19 | Medina del Campo | Poblet | 21 | 8 | 2
+ferdinand-ii-aragon | 1516-01-23 | Sos del Rey Católico | Granada | 32 | 10 | 3
+alfonso-xi | 1350-03-26 | Salamanca | Seville | 17 | 6 | 0
+peter-the-cruel | 1369-03-23 | Burgos | Montiel | 41 | 7 | 5
+henry-ii-castile | 1379-05-30 | Seville | Santo Domingo de la Calzada | 18 | 6 | 0
+john-i-castile | 1390-10-09 | Épila | Toledo | 17 | 5 | 1
+henry-iii-castile | 1406-12-25 | Burgos | Toledo | 14 | 5 | 0
+john-ii-castile | 1454-07-20 | Toro | Miraflores | 18 | 7 | 0
+henry-iv-castile | 1474-12-12 | Valladolid | Guadalupe | 20 | 7 | 0
+isabella | 1504-11-26 | Madrigal de las Altas Torres | Granada | 32 | 8 | 0
+joanna-castile | 1555-04-12 | Toledo | Granada | 24 | 6 | 4
+charles-v-emperor | 1558-09-21 | Ghent | El Escorial | 233 | 9 | 18
+philip-ii-spain | 1598-09-13 | Valladolid | El Escorial | 37 | 7 | 6
+philip-iii-spain | 1621-03-31 | Madrid | El Escorial | 20 | 5 | 0
+philip-iv-spain | 1665-09-17 | Valladolid | El Escorial | 23 | 6 | 0
+charles-ii-spain | 1700-11-01 | Madrid | Madrid | 21 | 5 | 0
+columbus | 1506-05-20 | Genoa | Seville | 37 | 8 | 23
+pizarro | 1541-06-26 | Trujillo | Lima | 30 | 7 | 11
+philip-v-spain | 1746-07-09 | Versailles | La Granja de San Ildefonso | 27 | 7 | 2
+louis-i-spain | 1724-08-31 | Madrid | El Escorial | 15 | 5 | 0
+ferdinand-vi | 1759-08-10 | Madrid | Madrid | 15 | 6 | 0
+charles-iii-spain | 1788-12-14 | Madrid | El Escorial | 28 | 9 | 4
+charles-iv-spain | 1819-01-19 | Portici | El Escorial | 19 | 6 | 2
+joseph-bonaparte | 1844-07-28 | Corte, Corsica | Paris | 39 | 8 | 10
+ferdinand-vii | 1833-09-29 | El Escorial | El Escorial | 39 | 8 | 1
+isabella-ii | 1904-04-09 | Madrid | El Escorial | 24 | 7 | 2
+amadeo-i | 1890-01-18 | Turin | Superga, Turin | 17 | 5 | 2
+alfonso-xii | 1885-11-25 | Madrid | El Escorial | 27 | 7 | 3
+alfonso-xiii | 1941-02-28 | Madrid | El Escorial | 13 | 5 | 1
+afonso-henriques | 1185-12-06 | Guimarães | Coimbra | 22 | 7 | 0
+sancho-i-portugal | 1211-03-26 | Coimbra | Coimbra | 14 | 6 | 0
+afonso-ii-portugal | 1223-03-25 | Coimbra | Alcobaça | 10 | 6 | 0
+sancho-ii-portugal | 1248-01-06 | Coimbra | Toledo | 10 | 6 | 0
+afonso-iii-portugal | 1279-02-16 | Coimbra | Alcobaça | 15 | 6 | 0
+dinis | 1325-01-07 | Lisbon | Odivelas | 17 | 7 | 0
+afonso-iv-portugal | 1357-05-28 | Coimbra | Lisbon | 18 | 7 | 0
+pedro-i-portugal | 1367-01-18 | Coimbra | Alcobaça | 15 | 6 | 0
+fernando-i-portugal | 1383-10-22 | Coimbra | Santarém | 22 | 7 | 0
+joao-i-portugal | 1433-08-14 | Lisbon | Batalha | 52 | 7 | 4
+nuno-alvares-pereira | 1431-11-01 | Cernache do Bonjardim | Lisbon | 50 | 7 | 3
+duarte | 1438-08-28 | Viseu | Batalha | 23 | 5 | 2
+henry-the-navigator | 1460-11-13 | Porto | Batalha | 37 | 7 | 12
+afonso-v-portugal | 1481-08-28 | Sintra | Batalha | 64 | 7 | 15
+joao-ii-portugal | 1495-10-25 | Lisbon | Batalha | 70 | 7 | 2
+manuel-i-portugal | 1521-12-13 | Alcochete | Belém | 61 | 7 | 0
+joao-iii-portugal | 1557-06-11 | Lisbon | Belém | 42 | 6 | 0
+sebastiao | 1578-08-04 | Lisbon | Belém | 35 | 6 | 13
+henrique-portugal | 1580-01-31 | Lisbon | Almeirim | 25 | 6 | 0
+vasco-da-gama | 1524-12-04 | Sines | Vidigueira | 41 | 7 | 29
+magellan | 1521-04-27 | Vila Real | Mactan | 29 | 7 | 20
+albuquerque | 1515-12-15 | Alhandra | Lisbon | 44 | 7 | 41
+joao-iv-portugal | 1656-11-06 | Vila Viçosa | Lisbon | 28 | 5 | 0
+afonso-vi-portugal | 1683-09-12 | Lisbon | Belém | 17 | 6 | 2
+pedro-ii-portugal | 1706-12-09 | Lisbon | Lisbon | 35 | 6 | 0
+joao-v-portugal | 1750-07-31 | Lisbon | Lisbon | 32 | 7 | 0
+jose-i-portugal | 1777-02-24 | Lisbon | Lisbon | 20 | 7 | 0
+pombal | 1782-05-08 | Lisbon | Lisbon | 25 | 6 | 3
+maria-i-portugal | 1816-03-20 | Lisbon | Lisbon | 27 | 7 | 5
+joao-vi-portugal | 1826-03-10 | Lisbon | Lisbon, São Vicente de Fora | 46 | 7 | 14
+miguel-portugal | 1866-11-14 | Queluz | Bronnbach | 43 | 7 | 12
+maria-ii-portugal | 1853-11-15 | Boa Vista, Rio de Janeiro | Lisbon, São Vicente de Fora | 36 | 7 | 11
+pedro-v-portugal | 1861-11-11 | Lisbon, palace of the Necessidades | Lisbon, São Vicente de Fora | 35 | 7 | 3
+luis-i-portugal | 1889-10-19 | Lisbon, palace of the Necessidades | Cascais | 22 | 6 | 13
+carlos-i-portugal | 1908-02-01 | Lisbon, palace of Ajuda | Lisbon | 11 | 6 | 2
+humayun | 1556-01-26 | Kabul | Dinpanah | 63 | 6 | 0
+mansingh | 1614-07-06 | Amber | Ellichpur | 53 | 5 | 0
+todarmal | 1589-11-08 | Lahore | Lahore | 34 | 6 | 0
+birbal | 1586-02-16 | Kalpi | the Karakar Pass | 20 | 5 | 0
+aibak | 1210-11-15 | Nishapur | Lahore | 29 | 6 | 0
+iltutmish | 1236-04-29 | the steppe of Turkistan | Delhi | 28 | 6 | 0
+razia | 1240-10-14 | Badaun | Kaithal | 15 | 5 | 0
+balban | 1287-02-15 | the steppe of Turkistan | Delhi | 41 | 6 | 0
+alauddin | 1316-01-04 | Delhi | Siri | 24 | 6 | 0
+kafur | 1316-02-08 | Cambay | Siri | 27 | 5 | 0
+ghiyas | 1325-02-15 | Dipalpur | Afghanpur | 11 | 5 | 0
+muhammadtughluq | 1351-03-20 | Delhi | the bank of the Indus near Thatta | 33 | 6 | 0
+firuz | 1388-09-20 | Delhi | Firozabad of Delhi | 34 | 6 | 0
+amirkhusrau | 1325-10-15 | Patiali | Ghiyaspur | 22 | 5 | 0
+sikandarlodi | 1517-11-21 | Jalali | Agra | 26 | 6 | 0
+ibrahimlodi | 1526-04-20 | Agra | Panipat | 11 | 5 | 0
+ranasanga | 1528-01-30 | Chitor | Baswa | 19 | 6 | 0
+ranakumbha | 1468-06-01 | Chitor | Kumbhalgarh | 19 | 5 | 0
+mahmudbegada | 1511-11-23 | Ahmadabad | Champaner | 33 | 5 | 2
+bahadurgujarat | 1537-02-13 | Champaner | the sea off Diu | 35 | 6 | 0
+krishnadevaraya | 1529-10-17 | Vijayanagara | Vijayanagara | 22 | 6 | 0
+ramaraya | 1565-01-23 | Vijayanagara | the field of Talikota | 16 | 5 | 0
+chandbibi | 1600-07-15 | Ahmadnagar | Ahmadnagar | 15 | 5 | 0
+kabir | 1518-01-15 | Lahartara | Magahar | 8 | 5 | 0
+chaitanya | 1533-06-29 | Navadvip | Puri | 44 | 6 | 0
+malikambar | 1626-05-14 | Paranda | Khuldabad | 18 | 6 | 0
+babur | 1530-12-26 | Andijan | Babur's Garden | 65 | 7 | 0
+shershah | 1545-05-22 | Bajwara | Sasaram | 31 | 7 | 0
+ranapratap | 1597-01-19 | Kumbhalgarh | Chawand | 11 | 6 | 0
+jahangir | 1627-10-28 | Fathpur Sikri | Shahdara | 49 | 7 | 0
+nurjahan | 1645-12-08 | Kandahar | Shahdara | 22 | 6 | 0
+shahjahan | 1666-01-22 | Lahore | the Taj Mahal | 67 | 8 | 0
+mumtaz | 1631-06-07 | Agra | the Taj Mahal | 19 | 6 | 0
+jahanara | 1681-09-06 | Ajmer | Nizamuddin | 23 | 6 | 0
+dara | 1659-08-30 | Ajmer | the tomb of Humayun | 42 | 8 | 0
+shuja | 1661-02-07 | Ajmer | Mrohaung | 34 | 7 | 0
+aurangzeb | 1707-02-20 | Dohad | Khuldabad | 82 | 9 | 0
+bahadur1 | 1712-02-27 | Burhanpur | Mahrauli | 44 | 7 | 0
+jaisingh1 | 1667-07-02 | Amber | Burhanpur | 28 | 7 | 0
+durgadas | 1718-11-22 | Salwa | Ujjain | 31 | 7 | 0
+khushal | 1689-02-20 | Akora | Isori | 19 | 6 | 0
+gulbadan | 1603-02-07 | Kabul | Agra | 27 | 7 | 0
+abulfazl | 1602-08-12 | Agra | Antri | 22 | 7 | 0
+nanak | 1539-09-22 | Nankana Sahib | Kartarpur on the Ravi | 32 | 8 | 0
+arjan | 1606-05-30 | Goindwal | Lahore | 16 | 6 | 0
+hargobind | 1644-03-19 | Wadali | Kiratpur | 27 | 7 | 0
+teghbahadur | 1675-11-11 | Amritsar | Shahjahanabad | 22 | 7 | 0
+gobindsingh | 1708-10-07 | Patna | Nander | 25 | 9 | 0
+bandasingh | 1716-06-19 | Rajauri | Mahrauli | 19 | 7 | 0
+ranjitsingh | 1839-06-27 | Gujranwala | Lahore | 35 | 9 | 0
+nalwa | 1837-04-30 | Gujranwala | Jamrud | 20 | 7 | 0
+jindkaur | 1863-08-01 | Gujranwala | London | 17 | 6 | 1
+duleepsingh | 1893-10-22 | Lahore | Elveden | 27 | 6 | 8
+gulabsingh | 1857-06-30 | Jammu | Srinagar | 23 | 7 | 0
+nasirtalpur | 1845-04-16 | Hyderabad in Sindh | Calcutta | 13 | 5 | 1
+shivaji | 1680-04-03 | Shivneri | Raigad | 35 | 8 | 0
+sambhaji | 1689-03-11 | Purandar | Tulapur | 18 | 7 | 0
+rajaram | 1700-03-02 | Rajgad | Sinhagad | 16 | 6 | 0
+tarabai | 1761-11-28 | Karad | Satara | 19 | 6 | 1
+shahu | 1749-12-15 | Raigad | Satara | 17 | 6 | 0
+bajirao1 | 1740-04-28 | Nasik | Raverkhedi | 17 | 7 | 0
+balajibajirao | 1761-06-23 | Poona | Poona | 17 | 6 | 0
+madhavrao1 | 1772-11-18 | Savanur | Theur | 14 | 5 | 0
+nanaphadnavis | 1800-03-13 | Satara | Poona | 16 | 7 | 0
+bajirao2 | 1851-01-28 | Dhar | Bithur | 16 | 7 | 0
+malharrao | 1766-05-20 | Jejuri | Alampur | 17 | 6 | 0
+ahilyabai | 1795-08-13 | Choundi | Maheshwar | 15 | 6 | 0
+mahadji | 1794-02-12 | Satara | Poona | 19 | 7 | 0
+begumsamru | 1836-01-27 | Kutana | Sardhana | 17 | 6 | 0
+yashwantrao | 1811-10-28 | Wafgaon | Bhanpura | 18 | 6 | 0
+daulatrao | 1827-03-21 | Satara | Gwalior | 16 | 6 | 0
+muhammadshah | 1748-04-15 | Ghazni | Shahjahanabad | 20 | 7 | 0
+nizamulmulk | 1748-05-21 | Agra | Burhanpur | 22 | 7 | 0
+jaisingh2 | 1743-09-21 | Amber | Jaipur | 17 | 6 | 0
+shahalam2 | 1806-11-19 | Shahjahanabad | Shahjahanabad | 19 | 6 | 0
+shujauddaula | 1775-01-26 | Delhi | Faizabad | 16 | 6 | 0
+alivardi | 1756-04-10 | Cuttack | Murshidabad | 15 | 7 | 0
+sirajuddaula | 1757-07-02 | Murshidabad | Murshidabad | 14 | 6 | 0
+mirjafar | 1765-02-05 | Murshidabad | Murshidabad | 11 | 5 | 0
+mirqasim | 1777-05-08 | Rajmahal | Kotwal, near Palwal | 16 | 7 | 0
+chandasahib | 1752-06-12 | Trichinopoly | Srirangam | 15 | 7 | 0
+rangapillai | 1761-01-12 | Perambur, Madras | Pondicherry | 16 | 5 | 0
+martanda | 1758-07-07 | Attingal | Trivandrum | 15 | 7 | 0
+haidarali | 1782-12-07 | Budikote | Narasingarayanpet | 21 | 10 | 0
+tipusultan | 1799-05-04 | Devanahalli | Seringapatam | 17 | 10 | 0
+wajidalishah | 1887-09-21 | Lucknow | Garden Reach, Calcutta | 8 | 6 | 0
+bahadurshah2 | 1862-11-07 | Shahjahanabad | Rangoon | 10 | 6 | 1
+lakshmibai | 1858-06-18 | Jhansi | Kotah-ki-Serai | 10 | 8 | 0
+hazratmahal | 1879-04-07 | Lucknow | Kathmandu | 8 | 6 | 0
+nanasahib | 1858-12-30 | Bithur | Banki, by the Nepal border | 13 | 7 | 0
+tantiatope | 1859-04-18 | Cawnpore | Sipri | 31 | 9 | 0
+kunwarsingh | 1858-04-26 | Jagdispur, Shahabad | Jagdispur, Shahabad | 13 | 6 | 0
+deanmahomet | 1851-02-24 | Patna | Brighton | 22 | 9 | 4
+abutaleb | 1806-06-15 | Lucknow | Mahoba | 32 | 7 | 13
+lutfullah | 1844-12-05 | Dhar | Surat | 32 | 10 | 9
+rammohunroy | 1833-09-27 | Radhanagar | Stapleton Grove | 15 | 7 | 4
+dwarkanath | 1846-08-01 | Calcutta | London | 21 | 6 | 13
+debendranath | 1899-06-15 | Calcutta | Calcutta | 18 | 7 | 2
+vidyasagar | 1891-07-29 | Birsingha | Calcutta | 12 | 6 | 0
+keshubsen | 1884-01-08 | Calcutta | Calcutta | 16 | 7 | 6
+syedahmadkhan | 1898-03-27 | Shahjahanabad | Aligarh | 18 | 6 | 4
+ramakrishna | 1886-08-16 | Kamarpukur | Cossipore | 13 | 7 | 0
+dayananda | 1883-10-30 | Morvi | Ajmer | 20 | 8 | 0
+vivekananda | 1900-12-09 | Calcutta | Belur | 47 | 9 | 19
+naoroji | 1899-06-15 | Bombay | London | 16 | 6 | 7
+ranade | 1900-12-28 | Niphad | Lonavla | 16 | 7 | 0
+ramabai | 1900-04-15 | Gangamul | Kedgaon | 19 | 6 | 6
+anandibai | 1887-02-26 | Poona | Poona | 16 | 6 | 4
+torudutt | 1877-08-30 | Calcutta | Calcutta | 14 | 5 | 5
+malabari | 1891-06-15 | Baroda | Bombay | 15 | 7 | 3
+tata | 1900-12-01 | Navsari | Bombay | 14 | 7 | 9
+tilak | 1899-12-29 | Ratnagiri | Lucknow | 16 | 8 | 2
+porus | 2484-06-15 | the city of Porus | the city of Porus | 9 | 5 | 0
+chandragupta | 2503-06-15 | the Hyphasis | Patna | 9 | 6 | 0
+ashoka | 2569-06-15 | Bhilsa | Patna | 15 | 14 | 0
+samudragupta | 0375-06-15 | Patna | Patna | 10 | 7 | 0
+harsha | 0647-06-15 | Thanesar | Kanauj | 15 | 8 | 0
+dahir | 0712-06-20 | Aror | Rawar | 11 | 6 | 0
+lalitaditya | 0760-06-15 | Srinagar | Dras | 9 | 6 | 0
+didda | 1003-08-07 | Lohara | Srinagar | 12 | 6 | 0
+jayapala | 1002-03-15 | Tabarhinda | Waihind | 8 | 7 | 0
+rajaraja | 1014-06-15 | Tanjore | Tanjore | 10 | 6 | 0
+rajendra | 1044-06-15 | Tanjore | Brahmadesam | 10 | 7 | 0
+prithviraj | 1192-06-15 | Ajmer | Ajmer | 10 | 9 | 0
+buddha | 2318-05-15 | Lumbini | Kushinagar | 24 | 18 | 0
+mahavira | 2274-10-15 | Vaishali | Pawapuri | 14 | 8 | 0
+ramanuja | 1137-02-15 | Sriperumbudur | Srirangam | 21 | 8 | 0

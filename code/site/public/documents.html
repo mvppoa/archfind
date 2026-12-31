@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Archeology Mapper: the documents</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="people.css">
+<link rel="stylesheet" href="documents.css">
+</head>
+<body>
+<header>
+  <h1>Documents</h1>
+  <nav aria-label="Other pages"><a href="people.html">Great people</a><a href="day.html">Day view</a><a href="index.html#trail">Whole trails</a><a href="sea.html">Sea routes</a></nav>
+</header>
+<section id="find" aria-label="Search the documents">
+  <div class="find-one"><input id="person" type="search" placeholder="Whose documents: Alfred, Brazil" autocomplete="off" spellcheck="false" aria-label="Whose documents: type a name or a country"><div id="found" hidden></div><div id="who" role="group" aria-label="Whose documents"></div></div>
+  <form id="ask"><input id="q" type="search" placeholder="Search inside the documents: Tewkesbury, &quot;duke of Clarence&quot;" autocomplete="off" aria-label="Words to search in the documents"><button class="do" type="submit">Search</button>
+    <label><input type="checkbox" id="named"> <span id="named-t">Only passages that name them</span></label><label><input type="checkbox" id="loose" checked> Take old spellings too</label></form>
+  <p id="try"></p>
+</section>
+<main>
+  <section id="list" aria-label="The books"></section>
+  <section id="links" aria-live="polite" aria-label="What was found"></section>
+</main>
+<script type="module" src="documents.js"></script>
+</body>
+</html>
