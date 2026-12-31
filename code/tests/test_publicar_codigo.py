@@ -33,7 +33,7 @@ class Code(unittest.TestCase):
         import json
         W = publicar.TO; P = json.loads((W / "people.json").read_text(encoding="utf-8")); D = len(json.loads((W / "documents.json").read_text(encoding="utf-8"))); r = self.files["README.md"].read_text(encoding="utf-8"); s = lambda k: sum(p[k] for p in P["people"])
         none = sum(bool(x.get("unchecked")) for f in W.glob("trail-*-finds.json") for x in json.loads(f.read_text(encoding="utf-8"))["places"])
-        for w in (f"{len(P['people'])} people linked to {len(P['nations'])} of", f"{s('stops'):,} dated stops", f"{s('quotes'):,} quotations", f"- {s('finds'):,} possible finds", f"{D:,} documents", f"{none} of the {s('finds'):,} possible finds"): self.assertIn(w, r)
+        for w in (f"{len(P['people'])} people linked to {len(P['nations'])} of", f"{s('stops'):,} dated stops", f"{s('quotes'):,} quotations", f"- {s('finds'):,} possible finds", f"{D:,} documents", f"{none:,} of the {s('finds'):,} possible finds"): self.assertIn(w, r)
     def test_links_between_the_texts_lead_somewhere(self):
         import re
         for n in ("README.md", "CONTRIBUTING.md"):

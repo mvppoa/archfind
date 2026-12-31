@@ -21,12 +21,12 @@ You can also pick a single day and see where the person was, or where they most 
 
 On 31 December 2026 the site held:
 
-- 368 people linked to 29 of today's countries
-- 34,236 dated stops with 50,366 quotations
-- 2,782 possible finds
+- 482 people linked to 32 of today's countries
+- 35,654 dated stops with 52,020 quotations
+- 3,682 possible finds
 - links to 1,983 documents
 
-It is a personal research project. It is still growing, and lives from China are being added now.
+It is a personal research project. It is still growing. The lives from China were added on 31 December 2026 and are the least checked.
 
 ## How a life is made
 
@@ -46,7 +46,7 @@ Please read this before you use anything here.
 - **Every stop has a grade.** A means the source names the person there with a date. B means it names them there with a loose date. C means the place is inferred. D means the record itself is doubtful.
 - **Translations are unchecked.** Most were made by an AI, and no scholar has reviewed them.
 - **The program checks the words, not their meaning.** It proves that a quotation stands in the book. It cannot prove that it was understood correctly.
-- **658 of the 2,782 possible finds have no checked source** for what is said about the place today. The site marks each of them.
+- **1,049 of the 3,682 possible finds have no checked source** for what is said about the place today. The site marks each of them.
 - **"No dig found" means that a web search found none.** It does not mean that nobody has dug there.
 
 If you want to cite something, open the source and check it yourself.

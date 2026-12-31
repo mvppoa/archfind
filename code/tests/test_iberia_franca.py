@@ -27,11 +27,12 @@ class One(mundo.World):
     def test_the_days_are_covered_once_and_the_guess_was_measured(self):
         t = self.K.time; no = lambda iso: t.no(*map(int, iso.split("-"))); g = self.T["days"]["segments"]; self.assertEqual((g[0]["a"], g[-1]["b"]), (self.T["days"]["first"], self.T["days"]["last"]))
         for a, b in zip(g, g[1:]): self.assertEqual(no(b["a"]), no(a["b"]) + 1)
-        self.assertGreater(self.T["days"]["error"]["n"], min(15, len(self.S) // 2 - 1)); self.assertIn(" km", self.T["days"]["error"]["text"])
+        near = sum(no(s["hi"]) - no(s["lo"]) <= 366 for s in self.S if s["id"] not in (self.K.cfg.get("not_alive") or []))          # many poets and ministers of China are known to be in a town for some years only: such records cannot test the guess
+        n = self.T["days"]["error"]["n"]; self.assertGreaterEqual(n, 3); self.assertGreater(n, min(15, len(self.S) // 2 - 1, near // 2 - 1)); self.assertIn(" km", self.T["days"]["error"]["text"])
 
     def test_every_move_has_a_way_that_joins_its_two_places(self):
         """As in test_vidas_mundo, but over an ocean the sum of the short stretches may lie 6 per cent off the whole way, and a man who went home over the sea in between has a long way round."""
-        home = {("chatham", "quebec08"), ("almazan", "barcelona"), ("provence", "nice")}          # Champlain sailed to France and back between the two; Peter the Cruel rode to Seville for his fleet; Charles V went home to Spain by sea and came back
+        home = {("chatham", "quebec08"), ("almazan", "barcelona"), ("provence", "nice"), ("mingzhou", "taizhou")}          # Champlain sailed to France and back between the two; Peter the Cruel rode to Seville for his fleet; Charles V went home to Spain by sea and came back; Emperor Gaozong fled out to sea round the islands of Zhoushan
         for a, b in zip(self.S, self.S[1:]):
             if km(a["c"], b["c"]) < 0.5: continue
             l = next(x for x in self.T["legs"] if (x["a"], x["b"]) == (a["id"], b["id"])); tv = l["routes"][0]["travel"]; way = tv["coords"]; far = l["sea"] and tv["km"] > 3000
@@ -46,7 +47,7 @@ class One(mundo.World):
         self.want = [*self.want[:5], int(self.want[4])]; super().test_the_finds()
 
     def test_the_register_has_the_person(self):
-        p = next(x for x in json.loads((SITE / "people.json").read_text(encoding="utf-8"))["people"] if x["id"] == self.id); self.assertTrue(set(p["nations"]) & {"France", "Spain", "Portugal", "India", "Pakistan"}); self.assertEqual(p["sex"] == "f", bool(self.T["lead"].get("woman")))
+        p = next(x for x in json.loads((SITE / "people.json").read_text(encoding="utf-8"))["people"] if x["id"] == self.id); self.assertTrue(set(p["nations"]) & {"France", "Spain", "Portugal", "India", "Pakistan", "China"}); self.assertEqual(p["sex"] == "f", bool(self.T["lead"].get("woman")))
         if p.get("crown"): self.assertLessEqual(p["crown"][1], p["crown"][2]); back = self.T.get("year_shift", 0); self.assertLessEqual(int(self.S[0]["lo"][:4]) - back, p["crown"][2]); self.assertGreaterEqual(int(self.want[0][:4]) - back, p["crown"][1])
 
 

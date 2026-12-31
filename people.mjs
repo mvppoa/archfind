@@ -37,7 +37,7 @@ export function byNation(people, chosen) {
 const swap = (x) => ({ ...x, a: x.b, b: x.a, people: x.people.map((p) => ({ ...p, a: p.b, b: p.a, na: p.nb, nb: p.na })), days: x.days.map((d) => ({ ...d, a: d.b, b: d.a, ta: d.tb, tb: d.ta })) })
 export const linkOf = (links, a, b) => { const x = links.find((l) => l.a === a && l.b === b), y = !x && links.find((l) => l.a === b && l.b === a); return x || (y ? swap(y) : null) }
 export function linksOf(links, id) {
-  const all = links.filter((l) => l.a === id || l.b === id).map((l) => { const other = l.a === id ? l.b : l.a, x = linkOf(links, id, other); return { other, ...x, together: x.days.filter((d) => d.kind === 'both').length, named: x.days.filter((d) => d.kind === 'named').length } })
+  const all = links.filter((l) => l.a === id || l.b === id).map((l) => { const other = l.a === id ? l.b : l.a, x = l.a === id ? l : swap(l); return { other, ...x, together: x.days.filter((d) => d.kind === 'both').length, named: x.days.filter((d) => d.kind === 'named').length } })
   return all.sort((x, y) => y.together + y.named - x.together - x.named || y.people.length - x.people.length || (x.kin?.near ?? 999) - (y.kin?.near ?? 999) || !!y.both_alive - !!x.both_alive)
 }
 export const chain = (kin) => kin.steps.map((s) => (s.word ? s.word + ' ' : '') + s.name).join(', ')

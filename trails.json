@@ -2588,5 +2588,803 @@
   "years": "1856 to 1920",
   "file": "trail-tilak.json",
   "order": 7.1807
+ },
+ {
+  "id": "wu-of-zhou",
+  "person": "King Wu of Zhou",
+  "years": "died about 1043 BC",
+  "file": "trail-wu-of-zhou.json",
+  "order": 20.01
+ },
+ {
+  "id": "huan-of-qi",
+  "person": "Duke Huan of Qi",
+  "years": "died 643 BC",
+  "file": "trail-huan-of-qi.json",
+  "order": 20.02
+ },
+ {
+  "id": "wen-of-jin",
+  "person": "Duke Wen of Jin",
+  "years": "697 or 671 to 628 BC",
+  "file": "trail-wen-of-jin.json",
+  "order": 20.03
+ },
+ {
+  "id": "zhuang-of-chu",
+  "person": "King Zhuang of Chu",
+  "years": "died 591 BC",
+  "file": "trail-zhuang-of-chu.json",
+  "order": 20.04
+ },
+ {
+  "id": "confucius",
+  "person": "Confucius",
+  "years": "551 to 479 BC",
+  "file": "trail-confucius.json",
+  "order": 20.05
+ },
+ {
+  "id": "wu-zixu",
+  "person": "Wu Zixu",
+  "years": "died 484 BC",
+  "file": "trail-wu-zixu.json",
+  "order": 20.06
+ },
+ {
+  "id": "goujian",
+  "person": "Goujian, King of Yue",
+  "years": "died about 465 BC",
+  "file": "trail-goujian.json",
+  "order": 20.07
+ },
+ {
+  "id": "mencius",
+  "person": "Mencius",
+  "years": "about 372 to 289 BC",
+  "file": "trail-mencius.json",
+  "order": 20.08
+ },
+ {
+  "id": "shang-yang",
+  "person": "Shang Yang",
+  "years": "about 390 to 338 BC",
+  "file": "trail-shang-yang.json",
+  "order": 20.09
+ },
+ {
+  "id": "wuling-of-zhao",
+  "person": "King Wuling of Zhao",
+  "years": "died 295 BC",
+  "file": "trail-wuling-of-zhao.json",
+  "order": 20.1
+ },
+ {
+  "id": "qu-yuan",
+  "person": "Qu Yuan",
+  "years": "about 340 to 278 BC",
+  "file": "trail-qu-yuan.json",
+  "order": 20.11
+ },
+ {
+  "id": "bai-qi",
+  "person": "Bai Qi",
+  "years": "died 257 BC",
+  "file": "trail-bai-qi.json",
+  "order": 20.12
+ },
+ {
+  "id": "li-si",
+  "person": "Li Si",
+  "years": "about 280 to 208 BC",
+  "file": "trail-li-si.json",
+  "order": 20.13
+ },
+ {
+  "id": "xiang-yu",
+  "person": "Xiang Yu",
+  "years": "232 to 202 BC",
+  "file": "trail-xiang-yu.json",
+  "order": 20.2
+ },
+ {
+  "id": "han-xin",
+  "person": "Han Xin",
+  "years": "died 196 BC",
+  "file": "trail-han-xin.json",
+  "order": 20.21
+ },
+ {
+  "id": "zhang-liang",
+  "person": "Zhang Liang",
+  "years": "died 186 BC",
+  "file": "trail-zhang-liang.json",
+  "order": 20.22
+ },
+ {
+  "id": "empress-lu",
+  "person": "Empress Lü of Han",
+  "years": "died 180 BC",
+  "file": "trail-empress-lu.json",
+  "order": 20.23
+ },
+ {
+  "id": "wen-of-han",
+  "person": "Emperor Wen of Han",
+  "years": "203 to 157 BC",
+  "file": "trail-wen-of-han.json",
+  "order": 20.24
+ },
+ {
+  "id": "wu-of-han",
+  "person": "Emperor Wu of Han",
+  "years": "157 to 87 BC",
+  "file": "trail-wu-of-han.json",
+  "order": 20.25
+ },
+ {
+  "id": "zhang-qian",
+  "person": "Zhang Qian",
+  "years": "died about 113 BC",
+  "file": "trail-zhang-qian.json",
+  "order": 20.26
+ },
+ {
+  "id": "wei-qing",
+  "person": "Wei Qing",
+  "years": "died 106 BC",
+  "file": "trail-wei-qing.json",
+  "order": 20.27
+ },
+ {
+  "id": "huo-qubing",
+  "person": "Huo Qubing",
+  "years": "140 to 117 BC",
+  "file": "trail-huo-qubing.json",
+  "order": 20.28
+ },
+ {
+  "id": "sima-qian",
+  "person": "Sima Qian",
+  "years": "about 145 to 86 BC",
+  "file": "trail-sima-qian.json",
+  "order": 20.29
+ },
+ {
+  "id": "su-wu",
+  "person": "Su Wu",
+  "years": "about 140 to 60 BC",
+  "file": "trail-su-wu.json",
+  "order": 20.3
+ },
+ {
+  "id": "wang-mang",
+  "person": "Wang Mang",
+  "years": "45 BC to AD 23",
+  "file": "trail-wang-mang.json",
+  "order": 20.31
+ },
+ {
+  "id": "guangwu",
+  "person": "Emperor Guangwu of Han",
+  "years": "5 BC to AD 57",
+  "file": "trail-guangwu.json",
+  "order": 20.32
+ },
+ {
+  "id": "ma-yuan",
+  "person": "Ma Yuan",
+  "years": "14 BC to AD 49",
+  "file": "trail-ma-yuan.json",
+  "order": 20.33
+ },
+ {
+  "id": "ban-chao",
+  "person": "Ban Chao",
+  "years": "AD 32 to 102",
+  "file": "trail-ban-chao.json",
+  "order": 20.34
+ },
+ {
+  "id": "cao-cao",
+  "person": "Cao Cao",
+  "years": "155 to 220",
+  "file": "trail-cao-cao.json",
+  "order": 20.4
+ },
+ {
+  "id": "liu-bei",
+  "person": "Liu Bei",
+  "years": "161 to 223",
+  "file": "trail-liu-bei.json",
+  "order": 20.41
+ },
+ {
+  "id": "sun-quan",
+  "person": "Sun Quan",
+  "years": "182 to 252",
+  "file": "trail-sun-quan.json",
+  "order": 20.42
+ },
+ {
+  "id": "guan-yu",
+  "person": "Guan Yu",
+  "years": "about 160 to 220",
+  "file": "trail-guan-yu.json",
+  "order": 20.43
+ },
+ {
+  "id": "zhuge-liang",
+  "person": "Zhuge Liang",
+  "years": "181 to 234",
+  "file": "trail-zhuge-liang.json",
+  "order": 20.44
+ },
+ {
+  "id": "zhou-yu",
+  "person": "Zhou Yu",
+  "years": "175 to 210",
+  "file": "trail-zhou-yu.json",
+  "order": 20.45
+ },
+ {
+  "id": "sima-yi",
+  "person": "Sima Yi",
+  "years": "179 to 251",
+  "file": "trail-sima-yi.json",
+  "order": 20.46
+ },
+ {
+  "id": "fu-jian",
+  "person": "Fu Jian",
+  "years": "338 to 385",
+  "file": "trail-fu-jian.json",
+  "order": 20.47
+ },
+ {
+  "id": "faxian",
+  "person": "Faxian",
+  "years": "about 337 to 422",
+  "file": "trail-faxian.json",
+  "order": 20.48
+ },
+ {
+  "id": "liu-yu",
+  "person": "Liu Yu",
+  "years": "363 to 422",
+  "file": "trail-liu-yu.json",
+  "order": 20.49
+ },
+ {
+  "id": "xiaowen",
+  "person": "Xiaowen",
+  "years": "467 to 499",
+  "file": "trail-xiaowen.json",
+  "order": 20.5
+ },
+ {
+  "id": "wu-of-liang",
+  "person": "Emperor Wu of Liang",
+  "years": "464 to 549",
+  "file": "trail-wu-of-liang.json",
+  "order": 20.51
+ },
+ {
+  "id": "wen-of-sui",
+  "person": "Emperor Wen of Sui",
+  "years": "541 to 604",
+  "file": "trail-wen-of-sui.json",
+  "order": 20.6
+ },
+ {
+  "id": "yang-of-sui",
+  "person": "Emperor Yang of Sui",
+  "years": "569 to 618",
+  "file": "trail-yang-of-sui.json",
+  "order": 20.61
+ },
+ {
+  "id": "gaozu-of-tang",
+  "person": "Emperor Gaozu of Tang",
+  "years": "566 to 635",
+  "file": "trail-gaozu-of-tang.json",
+  "order": 20.62
+ },
+ {
+  "id": "taizong",
+  "person": "Emperor Taizong",
+  "years": "598 to 649",
+  "file": "trail-taizong.json",
+  "order": 20.63
+ },
+ {
+  "id": "xuanzang",
+  "person": "Xuanzang",
+  "years": "602 to 664",
+  "file": "trail-xuanzang.json",
+  "order": 20.64
+ },
+ {
+  "id": "wu-zetian",
+  "person": "Wu Zetian",
+  "years": "624 to 705",
+  "file": "trail-wu-zetian.json",
+  "order": 20.65
+ },
+ {
+  "id": "di-renjie",
+  "person": "Di Renjie",
+  "years": "630 to 700",
+  "file": "trail-di-renjie.json",
+  "order": 20.66
+ },
+ {
+  "id": "yijing",
+  "person": "Yijing",
+  "years": "635 to 713",
+  "file": "trail-yijing.json",
+  "order": 20.67
+ },
+ {
+  "id": "xuanzong",
+  "person": "Emperor Xuanzong",
+  "years": "685 to 762",
+  "file": "trail-xuanzong.json",
+  "order": 20.68
+ },
+ {
+  "id": "yang-guifei",
+  "person": "Yang Guifei",
+  "years": "719 to 756",
+  "file": "trail-yang-guifei.json",
+  "order": 20.69
+ },
+ {
+  "id": "an-lushan",
+  "person": "An Lushan",
+  "years": "703 to 757",
+  "file": "trail-an-lushan.json",
+  "order": 20.7
+ },
+ {
+  "id": "guo-ziyi",
+  "person": "Guo Ziyi",
+  "years": "697 to 781",
+  "file": "trail-guo-ziyi.json",
+  "order": 20.71
+ },
+ {
+  "id": "jianzhen",
+  "person": "Jianzhen",
+  "years": "688 to 763",
+  "file": "trail-jianzhen.json",
+  "order": 20.72
+ },
+ {
+  "id": "li-bai",
+  "person": "Li Bai",
+  "years": "701 to 762",
+  "file": "trail-li-bai.json",
+  "order": 20.73
+ },
+ {
+  "id": "du-fu",
+  "person": "Du Fu",
+  "years": "712 to 770",
+  "file": "trail-du-fu.json",
+  "order": 20.74
+ },
+ {
+  "id": "han-yu",
+  "person": "Han Yu",
+  "years": "768 to 824",
+  "file": "trail-han-yu.json",
+  "order": 20.75
+ },
+ {
+  "id": "bai-juyi",
+  "person": "Bai Juyi",
+  "years": "772 to 846",
+  "file": "trail-bai-juyi.json",
+  "order": 20.76
+ },
+ {
+  "id": "huang-chao",
+  "person": "Huang Chao",
+  "years": "about 835 to 884",
+  "file": "trail-huang-chao.json",
+  "order": 20.77
+ },
+ {
+  "id": "zhu-wen",
+  "person": "Zhu Wen",
+  "years": "852 to 912",
+  "file": "trail-zhu-wen.json",
+  "order": 20.8
+ },
+ {
+  "id": "qian-liu",
+  "person": "Qian Liu",
+  "years": "852 to 932",
+  "file": "trail-qian-liu.json",
+  "order": 20.81
+ },
+ {
+  "id": "abaoji",
+  "person": "Abaoji",
+  "years": "872 to 926",
+  "file": "trail-abaoji.json",
+  "order": 20.82
+ },
+ {
+  "id": "li-cunxu",
+  "person": "Li Cunxu",
+  "years": "885 to 926",
+  "file": "trail-li-cunxu.json",
+  "order": 20.83
+ },
+ {
+  "id": "taizu-of-song",
+  "person": "Emperor Taizu of Song",
+  "years": "927 to 976",
+  "file": "trail-taizu-of-song.json",
+  "order": 20.84
+ },
+ {
+  "id": "taizong-of-song",
+  "person": "Emperor Taizong of Song",
+  "years": "939 to 997",
+  "file": "trail-taizong-of-song.json",
+  "order": 20.85
+ },
+ {
+  "id": "xiao-chuo",
+  "person": "Empress Dowager Xiao",
+  "years": "953 to 1009",
+  "file": "trail-xiao-chuo.json",
+  "order": 20.86
+ },
+ {
+  "id": "fan-zhongyan",
+  "person": "Fan Zhongyan",
+  "years": "989 to 1052",
+  "file": "trail-fan-zhongyan.json",
+  "order": 20.87
+ },
+ {
+  "id": "li-yuanhao",
+  "person": "Li Yuanhao",
+  "years": "1003 to 1048",
+  "file": "trail-li-yuanhao.json",
+  "order": 20.88
+ },
+ {
+  "id": "bao-zheng",
+  "person": "Bao Zheng",
+  "years": "999 to 1062",
+  "file": "trail-bao-zheng.json",
+  "order": 20.89
+ },
+ {
+  "id": "ouyang-xiu",
+  "person": "Ouyang Xiu",
+  "years": "1007 to 1072",
+  "file": "trail-ouyang-xiu.json",
+  "order": 20.9
+ },
+ {
+  "id": "sima-guang",
+  "person": "Sima Guang",
+  "years": "1019 to 1086",
+  "file": "trail-sima-guang.json",
+  "order": 20.91
+ },
+ {
+  "id": "wang-anshi",
+  "person": "Wang Anshi",
+  "years": "1021 to 1086",
+  "file": "trail-wang-anshi.json",
+  "order": 20.92
+ },
+ {
+  "id": "su-shi",
+  "person": "Su Shi",
+  "years": "1037 to 1101",
+  "file": "trail-su-shi.json",
+  "order": 20.93
+ },
+ {
+  "id": "aguda",
+  "person": "Aguda",
+  "years": "1068 to 1123",
+  "file": "trail-aguda.json",
+  "order": 20.94
+ },
+ {
+  "id": "huizong",
+  "person": "Emperor Huizong",
+  "years": "1082 to 1135",
+  "file": "trail-huizong.json",
+  "order": 20.95
+ },
+ {
+  "id": "gaozong-of-song",
+  "person": "Emperor Gaozong of Song",
+  "years": "1107 to 1187",
+  "file": "trail-gaozong-of-song.json",
+  "order": 20.96
+ },
+ {
+  "id": "yue-fei",
+  "person": "Yue Fei",
+  "years": "1103 to 1142",
+  "file": "trail-yue-fei.json",
+  "order": 20.97
+ },
+ {
+  "id": "wanyan-liang",
+  "person": "Wanyan Liang",
+  "years": "1122 to 1161",
+  "file": "trail-wanyan-liang.json",
+  "order": 20.98
+ },
+ {
+  "id": "lu-you",
+  "person": "Lu You",
+  "years": "1125 to 1210",
+  "file": "trail-lu-you.json",
+  "order": 20.99
+ },
+ {
+  "id": "zhu-xi",
+  "person": "Zhu Xi",
+  "years": "1130 to 1200",
+  "file": "trail-zhu-xi.json",
+  "order": 21.0
+ },
+ {
+  "id": "wen-tianxiang",
+  "person": "Wen Tianxiang",
+  "years": "1236 to 1283",
+  "file": "trail-wen-tianxiang.json",
+  "order": 21.01
+ },
+ {
+  "id": "kublai",
+  "person": "Kublai Khan",
+  "years": "1215 to 1294",
+  "file": "trail-kublai.json",
+  "order": 21.02
+ },
+ {
+  "id": "guo-shoujing",
+  "person": "Guo Shoujing",
+  "years": "1231 to 1316",
+  "file": "trail-guo-shoujing.json",
+  "order": 21.03
+ },
+ {
+  "id": "zhu-yuanzhang",
+  "person": "Zhu Yuanzhang",
+  "years": "1328 to 1398",
+  "file": "trail-zhu-yuanzhang.json",
+  "order": 21.04
+ },
+ {
+  "id": "yongle",
+  "person": "The Yongle Emperor",
+  "years": "1360 to 1424",
+  "file": "trail-yongle.json",
+  "order": 21.05
+ },
+ {
+  "id": "zheng-he",
+  "person": "Zheng He",
+  "years": "1371 to 1433",
+  "file": "trail-zheng-he.json",
+  "order": 21.06
+ },
+ {
+  "id": "zhengtong",
+  "person": "The Zhengtong Emperor",
+  "years": "1427 to 1464",
+  "file": "trail-zhengtong.json",
+  "order": 21.07
+ },
+ {
+  "id": "yu-qian",
+  "person": "Yu Qian",
+  "years": "1398 to 1457",
+  "file": "trail-yu-qian.json",
+  "order": 21.08
+ },
+ {
+  "id": "wang-yangming",
+  "person": "Wang Yangming",
+  "years": "1472 to 1529",
+  "file": "trail-wang-yangming.json",
+  "order": 21.09
+ },
+ {
+  "id": "zhengde",
+  "person": "The Zhengde Emperor",
+  "years": "1491 to 1521",
+  "file": "trail-zhengde.json",
+  "order": 21.1
+ },
+ {
+  "id": "jiajing",
+  "person": "The Jiajing Emperor",
+  "years": "1507 to 1567",
+  "file": "trail-jiajing.json",
+  "order": 21.11
+ },
+ {
+  "id": "hai-rui",
+  "person": "Hai Rui",
+  "years": "1514 to 1587",
+  "file": "trail-hai-rui.json",
+  "order": 21.12
+ },
+ {
+  "id": "qi-jiguang",
+  "person": "Qi Jiguang",
+  "years": "1528 to 1588",
+  "file": "trail-qi-jiguang.json",
+  "order": 21.13
+ },
+ {
+  "id": "zhang-juzheng",
+  "person": "Zhang Juzheng",
+  "years": "1525 to 1582",
+  "file": "trail-zhang-juzheng.json",
+  "order": 21.14
+ },
+ {
+  "id": "xu-xiake",
+  "person": "Xu Xiake",
+  "years": "1587 to 1641",
+  "file": "trail-xu-xiake.json",
+  "order": 21.15
+ },
+ {
+  "id": "yuan-chonghuan",
+  "person": "Yuan Chonghuan",
+  "years": "1584 to 1630",
+  "file": "trail-yuan-chonghuan.json",
+  "order": 21.16
+ },
+ {
+  "id": "li-zicheng",
+  "person": "Li Zicheng",
+  "years": "1606 to 1645",
+  "file": "trail-li-zicheng.json",
+  "order": 21.17
+ },
+ {
+  "id": "chongzhen",
+  "person": "The Chongzhen Emperor",
+  "years": "1611 to 1644",
+  "file": "trail-chongzhen.json",
+  "order": 21.18
+ },
+ {
+  "id": "zheng-chenggong",
+  "person": "Zheng Chenggong",
+  "years": "1624 to 1662",
+  "file": "trail-zheng-chenggong.json",
+  "order": 21.19
+ },
+ {
+  "id": "nurhaci",
+  "person": "Nurhaci",
+  "years": "1559 to 1626",
+  "file": "trail-nurhaci.json",
+  "order": 21.2
+ },
+ {
+  "id": "hong-taiji",
+  "person": "Hong Taiji",
+  "years": "1592 to 1643",
+  "file": "trail-hong-taiji.json",
+  "order": 21.21
+ },
+ {
+  "id": "shunzhi",
+  "person": "The Shunzhi Emperor",
+  "years": "1638 to 1661",
+  "file": "trail-shunzhi.json",
+  "order": 21.22
+ },
+ {
+  "id": "kangxi",
+  "person": "The Kangxi Emperor",
+  "years": "1654 to 1722",
+  "file": "trail-kangxi.json",
+  "order": 21.23
+ },
+ {
+  "id": "yongzheng",
+  "person": "The Yongzheng Emperor",
+  "years": "1678 to 1735",
+  "file": "trail-yongzheng.json",
+  "order": 21.24
+ },
+ {
+  "id": "qianlong",
+  "person": "The Qianlong Emperor",
+  "years": "1711 to 1799",
+  "file": "trail-qianlong.json",
+  "order": 21.25
+ },
+ {
+  "id": "jiaqing",
+  "person": "The Jiaqing Emperor",
+  "years": "1760 to 1820",
+  "file": "trail-jiaqing.json",
+  "order": 21.26
+ },
+ {
+  "id": "daoguang",
+  "person": "The Daoguang Emperor",
+  "years": "1782 to 1850",
+  "file": "trail-daoguang.json",
+  "order": 21.27
+ },
+ {
+  "id": "lin-zexu",
+  "person": "Lin Zexu",
+  "years": "1785 to 1850",
+  "file": "trail-lin-zexu.json",
+  "order": 21.28
+ },
+ {
+  "id": "hong-xiuquan",
+  "person": "Hong Xiuquan",
+  "years": "1814 to 1864",
+  "file": "trail-hong-xiuquan.json",
+  "order": 21.29
+ },
+ {
+  "id": "zeng-guofan",
+  "person": "Zeng Guofan",
+  "years": "1811 to 1872",
+  "file": "trail-zeng-guofan.json",
+  "order": 21.3
+ },
+ {
+  "id": "xianfeng",
+  "person": "The Xianfeng Emperor",
+  "years": "1831 to 1861",
+  "file": "trail-xianfeng.json",
+  "order": 21.31
+ },
+ {
+  "id": "zuo-zongtang",
+  "person": "Zuo Zongtang",
+  "years": "1812 to 1885",
+  "file": "trail-zuo-zongtang.json",
+  "order": 21.32
+ },
+ {
+  "id": "li-hongzhang",
+  "person": "Li Hongzhang",
+  "years": "1823 to 1901",
+  "file": "trail-li-hongzhang.json",
+  "order": 21.33
+ },
+ {
+  "id": "cixi",
+  "person": "Empress Dowager Cixi",
+  "years": "1835 to 1908",
+  "file": "trail-cixi.json",
+  "order": 21.34
+ },
+ {
+  "id": "guangxu",
+  "person": "The Guangxu Emperor",
+  "years": "1871 to 1908",
+  "file": "trail-guangxu.json",
+  "order": 21.35
  }
 ]

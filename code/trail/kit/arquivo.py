@@ -51,7 +51,9 @@ if n:
     if not old.endswith(b"\n"): old += b"\r\n"
     open(f"{D}/sources.csv.new", "wb").write(old + add.getvalue().encode("utf-8")); os.replace(f"{D}/sources.csv.new", f"{D}/sources.csv")
 other = sorted({f.split("/")[0] for f in used if not f.startswith(FOLDER + "/")})
-open(f"{D}/{FOLDER}/README.md", "w", encoding="utf-8", newline="\n").write(f"""# {name}
+mine = f"{leitor.ROOT}/trail/{HOME}/readme-{FOLDER}.md"          # a folder that was described by hand keeps its own text, with the figures filled in
+if os.path.exists(mine): page = open(mine, encoding="utf-8").read().replace("{rows}", f"{rows}").replace("{people}", f"{len(IDS)}").replace("{stops}", f"{sum(len(T['stops']) for _, T in TRAILS)}").replace("{files}", f"{len(used)}")
+else: page = (f"""# {name}
 
 {' '.join(told)}
 
@@ -63,4 +65,5 @@ open(f"{D}/{FOLDER}/README.md", "w", encoding="utf-8", newline="\n").write(f"""#
 
 ## Not here
 """ + "\n".join(missing) + "\n")
+open(f"{D}/{FOLDER}/README.md", "w", encoding="utf-8", newline="\n").write(page)
 print(f"{', '.join(IDS)}: {rows} rows in the table; {n} lines added to sources.csv; {len(used)} files used on the trail")

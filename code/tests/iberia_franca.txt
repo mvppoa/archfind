@@ -301,3 +301,117 @@ prithviraj | 1192-06-15 | Ajmer | Ajmer | 10 | 9 | 0
 buddha | 2318-05-15 | Lumbini | Kushinagar | 24 | 18 | 0
 mahavira | 2274-10-15 | Vaishali | Pawapuri | 14 | 8 | 0
 ramanuja | 1137-02-15 | Sriperumbudur | Srirangam | 21 | 8 | 0
+wu-of-zhou | 1758-01-01 | Bi | Hao, the capital of Zhou | 9 | 6 | 0
+huan-of-qi | 2158-10-07 | Ju | Linzi | 10 | 7 | 0
+wen-of-jin | 2173-12-01 | Pu | Jiang | 16 | 7 | 0
+zhuang-of-chu | 2210-06-01 | Ying | Ying | 8 | 7 | 0
+confucius | 2322-04-11 | Zouyi of Lu | Lu | 17 | 9 | 0
+wu-zixu | 2317-05-01 | Ying | Wu | 11 | 7 | 0
+goujian | 2336-01-01 | Zuili | Langya | 10 | 6 | 0
+mencius | 2512-01-01 | Zou | Zou | 10 | 6 | 0
+shang-yang | 2463-01-01 | Anyi | Mianchi | 10 | 7 | 0
+wuling-of-zhao | 2506-01-01 | Handan | Shaqiu | 11 | 7 | 0
+qu-yuan | 2523-06-01 | Zigui | the Miluo river | 9 | 6 | 0
+bai-qi | 2544-12-01 | Mei | Duyou | 9 | 8 | 0
+li-si | 2593-08-01 | Shangcai | Xianyang | 12 | 6 | 0
+xiang-yu | 2598-12-28 | Xiaxiang | Wujiang | 17 | 9 | 0
+han-xin | 2605-02-19 | Huaiyin | Changle Palace | 15 | 9 | 0
+zhang-liang | 2615-01-01 | Bolangsha | Chang'an | 12 | 9 | 0
+empress-lu | 2621-08-18 | Pei | Weiyang Palace | 11 | 7 | 0
+wen-of-han | 2644-07-06 | Zhongdu | Weiyang Palace | 10 | 8 | 0
+wu-of-han | 2714-03-29 | Weiyang Palace | Maoling | 13 | 10 | 0
+zhang-qian | 2686-01-01 | Chang'an | Chang'an | 13 | 8 | 0
+wei-qing | 2695-01-01 | Pingyang | Maoling | 10 | 8 | 0
+huo-qubing | 2684-01-01 | Pingyang | Maoling | 10 | 8 | 0
+sima-qian | 2715-01-01 | Longmen | Xiayang | 15 | 8 | 0
+su-wu | 2741-01-01 | the court of the Xiongnu | Duling | 9 | 6 | 0
+wang-mang | 2823-10-06 | Chang'an | Jian terrace | 8 | 6 | 0
+guangwu | 2857-03-29 | Jiyang | Luoyang | 17 | 9 | 0
+ma-yuan | 2849-04-21 | Beidi | the five streams of Wuling | 12 | 8 | 0
+ban-chao | 2902-09-01 | Pingling | Luoyang | 15 | 9 | 0
+cao-cao | 0220-03-15 | Qiao | Gaoling | 17 | 9 | 0
+liu-bei | 0223-05-18 | Zhuo | Baidi | 15 | 9 | 0
+sun-quan | 0252-04-26 | Wu | Jianye | 13 | 9 | 0
+guan-yu | 0219-12-24 | Xie | Zhangxiang | 10 | 8 | 0
+zhuge-liang | 0234-09-11 | Yangdu | Mount Dingjun | 14 | 10 | 0
+zhou-yu | 0210-01-01 | Shu | Baqiu | 9 | 8 | 0
+sima-yi | 0251-09-07 | Wen | Luoyang | 10 | 7 | 0
+fu-jian | 0385-10-16 | Ye | Xinping | 12 | 8 | 0
+faxian | 0420-01-01 | Pingyang | Jiangling | 25 | 10 | 3
+liu-yu | 0422-06-26 | Jingkou | Jianye | 11 | 8 | 0
+xiaowen | 0499-04-26 | Pingcheng | Changling | 13 | 9 | 0
+wu-of-liang | 0549-06-12 | Moling | the tomb of Xiuling | 12 | 7 | 0
+wen-of-sui | 0604-08-13 | Fengyi | Tailing | 10 | 7 | 0
+yang-of-sui | 0618-04-11 | Jinyang | Jiangdu | 14 | 9 | 0
+gaozu-of-tang | 0635-06-25 | Chang'an | Xianling | 11 | 6 | 0
+taizong | 0649-07-10 | Wugong | Zhaoling | 14 | 11 | 0
+xuanzang | 0664-03-04 | Goushi | the Xingjiao temple | 32 | 12 | 0
+wu-zetian | 0705-12-16 | Jiangling | Qianling | 13 | 8 | 0
+di-renjie | 0700-10-17 | Jinyang | Luoyang | 13 | 8 | 0
+yijing | 0713-01-01 | Qizhou | Chang'an | 19 | 9 | 9
+xuanzong | 0762-05-03 | Luoyang | Tailing | 15 | 9 | 0
+yang-guifei | 0756-07-15 | Chengdu | Mawei | 11 | 6 | 0
+an-lushan | 0757-01-30 | Yingzhou | Luoyang | 13 | 7 | 0
+guo-ziyi | 0781-07-09 | Huazhou | Chang'an | 12 | 8 | 0
+jianzhen | 0763-06-25 | Yangzhou | Nara | 20 | 9 | 4
+li-bai | 0762-01-01 | Changlong | Dangtu | 10 | 8 | 0
+du-fu | 0770-12-01 | Gong | the Xiang and Yuan | 19 | 10 | 0
+han-yu | 0824-12-25 | Heyang | Chang'an | 12 | 8 | 0
+bai-juyi | 0846-01-01 | Xinzheng | Luoyang | 14 | 8 | 0
+huang-chao | 0884-07-13 | Yuanqu | the Valley of the Wolf and the Tiger | 13 | 9 | 0
+zhu-wen | 0912-07-18 | Dangshan | Luoyang | 9 | 8 | 0
+qian-liu | 0932-05-06 | Lin'an | the Taimiao hill | 8 | 6 | 0
+abaoji | 0926-09-06 | the land of the Khitan | Zuling | 10 | 7 | 0
+li-cunxu | 0926-05-15 | Jinyang | Luoyang | 11 | 8 | 0
+taizu-of-song | 0976-11-14 | Luoyang | Yongchangling | 11 | 8 | 0
+taizong-of-song | 0997-05-08 | Kaifeng | Yongxiling | 8 | 6 | 0
+xiao-chuo | 1009-12-28 | Shangjing of Liao | Qianling | 8 | 6 | 0
+fan-zhongyan | 1052-06-19 | Xuzhou | Wan'an hill | 13 | 8 | 0
+li-yuanhao | 1048-01-19 | Lingzhou | Xingqing | 10 | 7 | 0
+bao-zheng | 1062-07-03 | Hefei | Hefei | 10 | 7 | 0
+ouyang-xiu | 1072-09-22 | Mianzhou | Xinzheng | 13 | 8 | 0
+sima-guang | 1086-10-11 | Guangshan | Xia | 10 | 7 | 0
+wang-anshi | 1086-05-21 | Linjiang | Jiangning | 11 | 7 | 0
+su-shi | 1101-08-24 | Meishan | Jia | 16 | 10 | 0
+aguda | 1123-09-19 | Huining | the Dafang hills | 11 | 8 | 0
+huizong | 1135-06-04 | Kaifeng | the tombs of the Six | 10 | 8 | 0
+gaozong-of-song | 1187-11-09 | Kaifeng | Hangzhou | 14 | 9 | 3
+yue-fei | 1142-01-27 | Tangyin | Hangzhou | 12 | 9 | 0
+wanyan-liang | 1161-12-15 | Huining | Yangzhou | 8 | 7 | 0
+lu-you | 1210-01-26 | on the Huai | Shaoxing | 15 | 8 | 0
+zhu-xi | 1200-04-23 | Youxi | Kaoting | 13 | 8 | 0
+wen-tianxiang | 1283-01-09 | Futian | Ji'an | 14 | 9 | 1
+kublai | 1294-02-18 | Karakorum | Dadu | 13 | 8 | 0
+guo-shoujing | 1316-01-01 | Xingtai | Dadu | 8 | 6 | 0
+zhu-yuanzhang | 1398-06-24 | Zhongli | Nanjing | 13 | 8 | 0
+yongle | 1424-08-12 | Nanjing | the Ming tombs | 13 | 8 | 0
+zheng-he | 1433-04-01 | Kunyang | Calicut | 21 | 8 | 15
+zhengtong | 1464-02-23 | Beijing | the Ming tombs | 9 | 6 | 0
+yu-qian | 1457-02-16 | Hangzhou | the Santai hill | 8 | 6 | 0
+wang-yangming | 1529-01-09 | Yuyao | Hongxi | 17 | 9 | 0
+zhengde | 1521-04-20 | Beijing | Beijing | 15 | 8 | 0
+jiajing | 1567-01-23 | Anlu | the Ming tombs | 10 | 6 | 0
+hai-rui | 1587-11-13 | Qiongshan | Binya | 8 | 7 | 0
+qi-jiguang | 1588-01-05 | Dengzhou | Dengzhou | 11 | 7 | 0
+zhang-juzheng | 1582-07-09 | Jiangling | Jiangling | 9 | 6 | 0
+xu-xiake | 1641-03-08 | Jiangyin | Jiangyin | 17 | 8 | 0
+yuan-chonghuan | 1630-09-22 | Dongguan | Beijing | 9 | 7 | 0
+li-zicheng | 1645-06-01 | Mizhi | the Jiugong hills | 15 | 9 | 0
+chongzhen | 1644-04-25 | Beijing | the Ming tombs | 10 | 7 | 0
+zheng-chenggong | 1662-06-23 | Hirado | the Fuchuan hill | 18 | 9 | 8
+nurhaci | 1626-09-30 | Hetu Ala | Fuling | 13 | 9 | 0
+hong-taiji | 1643-09-21 | Fe Ala | Zhaoling | 12 | 9 | 0
+shunzhi | 1661-02-05 | Shenyang | the Eastern Tombs | 8 | 6 | 0
+kangxi | 1722-12-20 | Beijing | the Eastern Tombs | 17 | 11 | 0
+yongzheng | 1735-10-08 | the house of Prince Yong | the Western Tombs | 9 | 6 | 0
+qianlong | 1799-02-07 | the house of Prince Yong | the Eastern Tombs | 15 | 10 | 0
+jiaqing | 1820-09-02 | the garden Yuanming | the Western Tombs | 8 | 7 | 0
+daoguang | 1850-02-26 | Beijing | the Western Tombs | 9 | 7 | 0
+lin-zexu | 1850-11-22 | Fuzhou | Puning | 14 | 9 | 0
+hong-xiuquan | 1864-06-01 | Hua | Nanjing | 10 | 8 | 0
+zeng-guofan | 1872-03-12 | Xiangxiang | Pingtang | 13 | 10 | 0
+xianfeng | 1861-08-22 | the garden Yuanming | the Eastern Tombs | 8 | 6 | 0
+zuo-zongtang | 1884-12-01 | Xiangyin | Baizhu | 15 | 8 | 0
+li-hongzhang | 1901-11-07 | Hefei | Hefei | 16 | 9 | 2
+cixi | 1908-11-15 | Beijing | the Eastern Tombs | 15 | 9 | 0
+guangxu | 1908-11-14 | Beijing | the Western Tombs | 12 | 9 | 0
