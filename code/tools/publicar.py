@@ -5,7 +5,7 @@ import json, re, shutil, sqlite3, sys
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]; FROM = ROOT / "site/public"; TO = ROOT / "publish/web"
 OUT = {"links.json", "documents.html", "documents.js", "documents.css", "mock-day-view.html", "trail.json"}
-KEEP = {".git", "code", "LICENSE", "README.md"}                                  # written by git and by publicar_codigo.py, not by this file
+KEEP = {".git", "code", "LICENSE", "README.md", "CONTRIBUTING.md"}                                  # written by git and by publicar_codigo.py, not by this file
 FINDS = "--no-finds" not in sys.argv
 MOST = 14                                                                      # words of one quotation from a book whose rights were not cleared
 site = lambda u: u.split()[0].rstrip("/") if u else ""
